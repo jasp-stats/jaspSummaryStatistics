@@ -42,8 +42,13 @@ SummaryStatsTTestBayesianIndependentSamples(
   sd2 = 0,
   tStatistic = 0,
   uniformDienesLowerBound = 0.707,
-  uniformDienesUpperBound = 0.707
+  uniformDienesUpperBound = 0.707,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 S.S. Bayesian Independent Samples T-Test

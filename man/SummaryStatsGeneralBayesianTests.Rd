@@ -28,8 +28,8 @@ SummaryStatsGeneralBayesianTests(
   nullParMean = 0,
   nullParScale = 1,
   nullParScale2 = 1,
-  nullTruncationLower = -inf,
-  nullTruncationUpper = inf,
+  nullTruncationLower = -Inf,
+  nullTruncationUpper = Inf,
   nullType = "spike",
   plotHeight = 320,
   plotWidth = 480,
@@ -37,8 +37,13 @@ SummaryStatsGeneralBayesianTests(
   posteriorPlotPrior = FALSE,
   predictionPlot = FALSE,
   priorPlot = FALSE,
-  priorsAlt = list(list(name = "#", type = "normal"))
+  priorsAlt = list(list(name = "#", type = "normal")),
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 S.S. General Bayesian Tests

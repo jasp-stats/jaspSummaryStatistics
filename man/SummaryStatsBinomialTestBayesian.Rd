@@ -17,8 +17,13 @@ SummaryStatsBinomialTestBayesian(
   priorPosteriorPlot = FALSE,
   priorPosteriorPlotAdditionalInfo = TRUE,
   successes = 0,
-  testValue = 0.5
+  testValue = 0.5,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 S.S. Bayesian Binomial Test

@@ -23,8 +23,13 @@ SummaryStatsCorrelationBayesianPairs(
   priorWidth = 1,
   rObs = 0,
   rhoSObs = 0,
-  tauObs = 0
+  tauObs = 0,
+  ...
 )
+}
+\arguments{
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 S.S. Bayesian Correlation

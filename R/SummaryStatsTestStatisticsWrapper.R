@@ -40,6 +40,8 @@
 #'   \item \code{"f"}: Use for comparing variances or in ANOVA
 #' }
 #' @param zStatistic, Enter the calculated z-statistic value
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 SummaryStatsTestStatistics <- function(
           data = NULL,
           version = "1",
@@ -54,9 +56,15 @@ SummaryStatsTestStatistics <- function(
           tDf = 1,
           tStatistic = 0,
           testType = "z",
-          zStatistic = 0) {
+          zStatistic = 0,
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to SummaryStatsTestStatistics must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("SummaryStatsTestStatistics has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

@@ -19,6 +19,8 @@
 
 #' S.S. Bayesian Z-Test
 #'
+#' @param ... options that are not an argument of this function: the options of an older version of the
+#'   analysis, to be used together with `version`. They are upgraded to the options of this version.
 SummaryStatsBayesianZTest <- function(
           data = NULL,
           version = "1",
@@ -46,9 +48,15 @@ SummaryStatsBayesianZTest <- function(
           priorMean = 0,
           priorPosteriorPlot = FALSE,
           priorPosteriorPlotAdditionalInfo = TRUE,
-          priorSd = 1) {
+          priorSd = 1,
+          ...) {
 
-   options <- mget(names(formals(sys.function())), envir = environment(), inherits = FALSE)
+   options <- mget(setdiff(names(formals(sys.function())), "..."), envir = environment(), inherits = FALSE)
+   options <- c(options, list(...))
+   if (!all(nzchar(names(options))) || anyDuplicated(names(options)))
+      stop("The extra options given to SummaryStatsBayesianZTest must be named, each name once.")
+   if (...length() > 0L && missing(version))
+      stop("SummaryStatsBayesianZTest has no option ", paste(names(list(...)), collapse = ", "), ". Options of an older version need the `version` they were written for.")
    options[["data"]] <- NULL
    options[["version"]] <- NULL
 

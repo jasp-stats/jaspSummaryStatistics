@@ -18,7 +18,8 @@ SummaryStatsTestStatistics(
   tDf = 1,
   tStatistic = 0,
   testType = "z",
-  zStatistic = 0
+  zStatistic = 0,
+  ...
 )
 }
 \arguments{
@@ -52,6 +53,9 @@ SummaryStatsTestStatistics(
 }}
 
 \item{zStatistic, }{Enter the calculated z-statistic value}
+
+\item{...}{options that are not an argument of this function: the options of an older version of the
+analysis, to be used together with `version`. They are upgraded to the options of this version.}
 }
 \description{
 S.S. Test Statistics
