@@ -1,0 +1,59 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Gronau, Q. F., Ly, A., & Wagenmakers, E.-J. (2017). Informed Bayesian T-Tests. The American Statistician."
+  ],
+  "data": [
+    {
+      "BF": 1.4540001267828389,
+      "error": 0.0001234868952388663,
+      "n1": 20,
+      "n2": 20,
+      "pValue": 0.05268507096766706,
+      "t": 2
+    }
+  ],
+  "footnotes": [],
+  "name": "ttestContainer_ttestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "name": "n1",
+        "title": "n₁",
+        "type": "integer"
+      },
+      {
+        "name": "n2",
+        "title": "n₂",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF₁₀",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error",
+        "title": "error %",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pValue",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Independent Samples T-Test"
+}

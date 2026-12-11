@@ -20,10 +20,8 @@ test_that("Prior and Posterior plot matches", {
 })
 
 test_that("Bayesian Independent Samples T-Test table results match", {
-  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.08420871, 0.001761993, 20, 20, 0.986483662535044,
-                           2.3))
+  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-independent-samples-t-test")
 })
 
 options <- jaspTools::analysisOptions("SummaryStatsTTestBayesianIndependentSamples")
@@ -78,29 +76,28 @@ test_that("BF Type Label Switches Correctly Prior Posterior", {
   jaspTools::expect_equal_plots(testPlot, "prior-and-posterior-3")
 })
 
-test_that("Informed priors work", {
+informedPriorTable <- function(prior) {
   options <- analysisOptions("SummaryStatsTTestBayesianIndependentSamples")
 
   options$sampleSizeGroupOne     <- 20
   options$sampleSizeGroupTwo     <- 20
   options$tStatistic <- 2
   options$effectSizeStandardized <- "informative"
+  options$informativeStandardizedEffectSize <- prior
 
-  reference <- list(
-    t      = list(1.45400012678284, 0.000123486895286172, 20, 20, 0.0526850709676671, 2),
-    normal = list(2.04756225232945, "NaN", 20, 20, 0.0526850709676671, 2)
-  )
+  set.seed(1)
+  results <- runAnalysis("SummaryStatsTTestBayesianIndependentSamples", NULL, options)
+  results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+}
 
-  for (informativeStandardizedEffectSize in c("normal", "t")) {
+test_that("Informed normal prior results match", {
+  table <- informedPriorTable("normal")
+  jaspTools::expect_snapshot_table(table, "informed-normal-prior")
+})
 
-    options$informativeStandardizedEffectSize <- informativeStandardizedEffectSize
-    set.seed(1)
-    results <- runAnalysis("SummaryStatsTTestBayesianIndependentSamples", NULL, options)
-    table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]][["data"]]
-    jaspTools::expect_equal_tables(table, reference[[informativeStandardizedEffectSize]])
-
-  }
-
+test_that("Informed t prior results match", {
+  table <- informedPriorTable("t")
+  jaspTools::expect_snapshot_table(table, "informed-t-prior")
 })
 
 
