@@ -17,10 +17,9 @@ test_that("SummaryStatsBinomialTestBayesian (analysis 1) results match", {
           successes = 132,
           testValue = 0.3333))
 
-  table <- results[["results"]][["binomialContainer"]][["collection"]][["binomialContainer_bayesianBinomialTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(103.140767729288, 868, 4.03925476547532e-48, 0.132, 132, 0.3333
-    ))
+  snapshotTableNode <- results[["results"]][["binomialContainer"]][["collection"]][["binomialContainer_bayesianBinomialTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-1-bayesian-binomial")
 
   plotName <- results[["results"]][["binomialContainer"]][["collection"]][["binomialContainer_priorPosteriorPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
@@ -42,10 +41,9 @@ test_that("SummaryStatsBinomialTestBayesian (analysis 2) results match", {
           successes = 410,
           testValue = 0.3333))
 
-  table <- results[["results"]][["binomialContainer"]][["collection"]][["binomialContainer_bayesianBinomialTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list(9.56311531468677, 590, 4.59094227995384e-07, 0.41, 410, 0.3333
-    ))
+  snapshotTableNode <- results[["results"]][["binomialContainer"]][["collection"]][["binomialContainer_bayesianBinomialTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "analysis-2-bayesian-binomial")
 
   plotName <- results[["results"]][["binomialContainer"]][["collection"]][["binomialContainer_priorPosteriorPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
