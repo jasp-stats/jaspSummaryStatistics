@@ -1,0 +1,54 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Morey, R. D., & Rouder, J. N. (2015). BayesFactor (Version 0.9.11-3)[Computer software].",
+    "Rouder, J. N., Speckman, P. L., Sun, D., Morey, R. D., & Iverson, G. (2009). Bayesian t tests for accepting and rejecting the null hypothesis. Psychonomic Bulletin & Review, 16, 225-237."
+  ],
+  "data": [
+    {
+      "BF": 2428.056755772947,
+      "error": 3.188887505452294e-09,
+      "n1": 20,
+      "pValue": 8.979235472490839e-06,
+      "t": 6
+    }
+  ],
+  "footnotes": [],
+  "name": "ttestContainer_ttestTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "t",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "name": "n1",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "BF₁₀",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "error",
+        "title": "error %",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pValue",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian One Sample T-Test"
+}
