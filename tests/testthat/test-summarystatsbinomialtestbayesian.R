@@ -13,10 +13,8 @@ test_that("Main table results match", {
   options$priorPosteriorPlotAdditionalInfo <- FALSE
 
   results <- jaspTools::runAnalysis("SummaryStatsBinomialTestBayesian", "debug.csv", options)
-  table   <- results[["results"]][["binomialContainer"]][["collection"]][["binomialContainer_bayesianBinomialTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(4.32337507642424e-15, 42, 8.41375589059492e-17, 0.58, 58, 0.2)
-  )
+  table   <- results[["results"]][["binomialContainer"]][["collection"]][["binomialContainer_bayesianBinomialTable"]]
+  jaspTools::expect_snapshot_table(table, "summary-stats-binomial-test-bayesian")
 })
 
 test_that("Prior posterior plots match", {
