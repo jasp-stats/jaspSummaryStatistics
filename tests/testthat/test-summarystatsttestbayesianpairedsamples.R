@@ -17,10 +17,8 @@ test_that("Bayes Factor Robustness Check plot matches", {
 })
 
 test_that("Bayesian Paired Samples T-Test table results match", {
-  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.0821009262649839, 0.021753325120914, 20, 0.983523708768303,
-                           2.3))
+  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-paired-samples-t-test")
 })
 
 test_that("Default Prior and Posterior plot matches", {
@@ -42,10 +40,8 @@ results <- jaspTools::runAnalysis("SummaryStatsTTestBayesianPairedSamples", "deb
 
 
 test_that("Bayesian Paired Samples T-Test table results match", {
-  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.0644349416204716, 0.000247553379975798, 20, 0.983523708768303,
-                           2.3))
+  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-paired-samples-t-test-2")
 })
 
 test_that("Informative Cauchy Prior and Posterior plot matches", {
