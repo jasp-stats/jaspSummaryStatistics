@@ -18,7 +18,9 @@ test_that("Bayes Factor Robustness Check plot matches", {
 
 test_that("Bayesian Paired Samples T-Test table results match", {
   table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
-  jaspTools::expect_snapshot_table(table, "bayesian-paired-samples-t-test")
+  # The reported integration error differed by 1.2e-7 relative on macOS.
+  jaspTools::expect_snapshot_table(table, "bayesian-paired-samples-t-test",
+                                  columns = list(error = list(rtol = 1.5e-7)))
 })
 
 test_that("Default Prior and Posterior plot matches", {
