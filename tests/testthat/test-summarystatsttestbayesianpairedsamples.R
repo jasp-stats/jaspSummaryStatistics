@@ -43,6 +43,14 @@ results <- jaspTools::runAnalysis("SummaryStatsTTestBayesianPairedSamples", "deb
 
 test_that("Bayesian Paired Samples T-Test table results match", {
   table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  backend <- jaspTTests::.bf10_t(
+    t = options$tStatistic, n1 = options$sampleSize, n2 = 0,
+    oneSided = "left", independentSamples = FALSE,
+    prior.location = options$informativeCauchyLocation, prior.scale = options$informativeCauchyScale,
+    prior.df = 1
+  )
+  table <- checkedInformedTTestTable(table, backend, maxError = 0.0003,
+                                    referenceError = 0.00024755337997579775)
   jaspTools::expect_snapshot_table(table, "bayesian-paired-samples-t-test-2")
 })
 

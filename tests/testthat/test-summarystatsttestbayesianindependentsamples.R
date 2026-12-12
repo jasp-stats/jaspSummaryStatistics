@@ -21,7 +21,18 @@ test_that("Prior and Posterior plot matches", {
 
 test_that("Bayesian Independent Samples T-Test table results match", {
   table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
-  jaspTools::expect_snapshot_table(table, "bayesian-independent-samples-t-test")
+  backend <- jaspTTests::.bf10_t(
+    t = options$tStatistic, n1 = options$sampleSizeGroupOne, n2 = options$sampleSizeGroupTwo,
+    oneSided = "left", independentSamples = TRUE,
+    prior.location = options$informativeCauchyLocation, prior.scale = options$informativeCauchyScale,
+    prior.df = 1
+  )
+  table <- checkedInformedTTestTable(table, backend, maxError = 0.002,
+                                    referenceError = 0.0017619930972240642)
+  # Direct integration over the left half-space gives BF 0.08420871696394.
+  # The relative difference from the reference is 2.8e-8.
+  jaspTools::expect_snapshot_table(table, "bayesian-independent-samples-t-test",
+                                  columns = list(BF = list(rtol = 3e-8)))
 })
 
 options <- jaspTools::analysisOptions("SummaryStatsTTestBayesianIndependentSamples")
