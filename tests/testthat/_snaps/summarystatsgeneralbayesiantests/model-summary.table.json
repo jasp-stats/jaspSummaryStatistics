@@ -1,0 +1,64 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": 0.7071067811870348,
+      "prior": "Normal(0, 1)"
+    },
+    {
+      "bf": 0.6034501612215087,
+      "prior": "Student-t(0, 1, 2)"
+    },
+    {
+      "bf": 0.5231565837312654,
+      "prior": "Cauchy(0, 1)"
+    },
+    {
+      "bf": 0.8556243918921488,
+      "prior": "Beta(1, 1)"
+    },
+    {
+      "bf": 0.8556243918921488,
+      "prior": "Uniform(0, 1)"
+    },
+    {
+      "bf": 1,
+      "prior": "Spike(0)"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Compared to Spike(0)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The variance parameter of the normal distribution is assumed to be known."
+    }
+  ],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "prior",
+        "title": "Prior",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₁₀",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}

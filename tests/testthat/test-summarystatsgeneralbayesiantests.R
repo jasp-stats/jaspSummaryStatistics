@@ -197,11 +197,8 @@ context("SummaryStatsGeneralBayesianTests")
   })
 
   test_that("Model Summary table results match", {
-    table <- results[["results"]][["summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(0.707106781332586, "Normal(0, 1)", 0.603450159840562, "Student-t(0, 1, 2)",
-                                        0.523156583731265, "Cauchy(0, 1)", 0.855624391892149, "Beta(1, 1)",
-                                        0.855624391892149, "Uniform(0, 1)", 1, "Spike(0)"))
+    table <- results[["results"]][["summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "model-summary")
   })
 }
 
@@ -288,10 +285,8 @@ context("SummaryStatsGeneralBayesianTests")
   })
 
   test_that("Model Summary table results match", {
-    table <- results[["results"]][["summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(0.783756975624425, "Normal(0, 1)[0,Inf]", 0.754502380085506, "Spike(0)",
-                                        0.691711889090138, "Uniform(0, 1)"))
+    table <- results[["results"]][["summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "model-summary-2")
   })
 }
 
@@ -370,10 +365,8 @@ context("SummaryStatsGeneralBayesianTests")
   })
 
   test_that("Model Summary table results match", {
-    table <- results[["results"]][["summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(0.136960751151379, "Normal(1, 1)[0,1]", 0.00485715712281256, "Spike(0.99)"
-                                   ))
+    table <- results[["results"]][["summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "model-summary-3")
   })
 }
 
@@ -432,9 +425,8 @@ context("SummaryStatsGeneralBayesianTests")
   })
 
   test_that("Model Summary table results match", {
-    table <- results[["results"]][["summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(1, "Cauchy(0, 1)", 0.0320362390728735, "Spike(0.99)"))
+    table <- results[["results"]][["summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "model-summary-4")
   })
 }
 
@@ -493,8 +485,7 @@ context("SummaryStatsGeneralBayesianTests")
   })
 
   test_that("Model Summary table results match", {
-    table <- results[["results"]][["summaryTable"]][["data"]]
-    jaspTools::expect_equal_tables(table,
-                                   list(0.969549456078832, "Uniform(0, 1)", 1, "Spike(0.5)"))
+    table <- results[["results"]][["summaryTable"]]
+    jaspTools::expect_snapshot_table(table, "model-summary-5")
   })
 }

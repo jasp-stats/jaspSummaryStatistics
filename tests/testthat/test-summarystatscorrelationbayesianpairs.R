@@ -15,10 +15,8 @@ test_that("Kendall Bayesian Correlation Table results match", {
   set.seed(1)
   results <- jaspTools::runAnalysis("SummaryStatsCorrelationBayesianPairs", "debug.csv", options)
 
-  table <- results[["results"]][["correlationContainer"]][["collection"]][["correlationContainer_corBayesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(25.3830367605608, 0.0045022511255628, 50, 0.998944254496665, -0.3,
-                           0.0500250125062531))
+  table <- results[["results"]][["correlationContainer"]][["collection"]][["correlationContainer_corBayesTable"]]
+  jaspTools::expect_snapshot_table(table, "kendall-bayesian-correlation")
 })
 
 test_that("Kendall Bayes Factor Robustness Check plot matches", {

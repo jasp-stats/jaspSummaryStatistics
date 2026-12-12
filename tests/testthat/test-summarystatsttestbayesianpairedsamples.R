@@ -17,10 +17,10 @@ test_that("Bayes Factor Robustness Check plot matches", {
 })
 
 test_that("Bayesian Paired Samples T-Test table results match", {
-  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.0821009262649839, 0.021753325120914, 20, 0.983523708768303,
-                           2.3))
+  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  # The reported integration error differed by 1.2e-7 relative on macOS.
+  jaspTools::expect_snapshot_table(table, "bayesian-paired-samples-t-test",
+                                  columns = list(error = list(rtol = 1.5e-7)))
 })
 
 test_that("Default Prior and Posterior plot matches", {
@@ -42,10 +42,16 @@ results <- jaspTools::runAnalysis("SummaryStatsTTestBayesianPairedSamples", "deb
 
 
 test_that("Bayesian Paired Samples T-Test table results match", {
-  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(0.0644349416204716, 0.000247553379975798, 20, 0.983523708768303,
-                           2.3))
+  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  backend <- jaspTTests::.bf10_t(
+    t = options$tStatistic, n1 = options$sampleSize, n2 = 0,
+    oneSided = "left", independentSamples = FALSE,
+    prior.location = options$informativeCauchyLocation, prior.scale = options$informativeCauchyScale,
+    prior.df = 1
+  )
+  table <- checkedInformedTTestTable(table, backend, maxError = 0.0003,
+                                    referenceError = 0.00024755337997579775)
+  jaspTools::expect_snapshot_table(table, "bayesian-paired-samples-t-test-2")
 })
 
 test_that("Informative Cauchy Prior and Posterior plot matches", {
