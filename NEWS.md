@@ -18,6 +18,7 @@
 
 ## Fixed
 * Bayesian t-tests: with BF01 chosen, the Bayes factor robustness check now shows the maximum BF01 and its prior width, with its point on the curve; before, it showed a BF10 value ([Issue #1404](https://github.com/jasp-stats/jasp-issues/issues/1404)).
+* Bayesian One Sample T-Test: with mean and SD input, the footnote of a one-sided test now names the test value instead of 0, and the results update when only the test value changes ([Issue #4268](https://github.com/jasp-stats/jasp-issues/issues/4268)).
 
 ---
 
