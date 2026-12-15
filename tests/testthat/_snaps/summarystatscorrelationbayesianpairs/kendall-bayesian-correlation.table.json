@@ -1,0 +1,71 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "van Doorn, J.B., Ly, A., Marsman, M. & Wagenmakers, E.-J. (2018). Bayesian Inference for Kendall's Rank Correlation Coefficient. The American Statistician, 72(4), 303-308.",
+    "van Doorn, J.B., Ly, A., Marsman, M., & Wagenmakers, E.-J. (2019). Bayesian Estimation of Kendall's tau Using a Latent Normal Approach. Statistics and Probability Letters, 145, 268-272."
+  ],
+  "data": [
+    {
+      "bf": 25.38303676056084,
+      "lowerCi": 0.004502251125562795,
+      "n": 50,
+      "p": 0.9989442544966647,
+      "stat": -0.3,
+      "upperCi": 0.05002501250625313
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "For all tests, the alternative hypothesis specifies that the correlation is positive."
+    }
+  ],
+  "name": "correlationContainer_corBayesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stat",
+        "title": "tau",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₀₊",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "p",
+        "title": "p",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "lowerCi",
+        "overTitle": "69% Credible interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "upperCi",
+        "overTitle": "69% Credible interval",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Correlation Table"
+}

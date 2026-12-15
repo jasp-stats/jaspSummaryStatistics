@@ -9,8 +9,8 @@ test_that("Main table results match", {
   options$alternative      <- "greater"
   results <- jaspTools::runAnalysis("SummaryStatsTTestBayesianOneSample", "debug.csv", options)
 
-  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table, list(1.32450670641619, 6.22497516251846e-05, 23,  0.015654342509863, 2.3))
+  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  jaspTools::expect_snapshot_table(table, "summary-statistics-bayesian-one-sample-t-test")
 })
 
 test_that("BF for Informed and Default Prior Matches", {
@@ -46,10 +46,8 @@ test_that("Bayes Factor Robustness Check plot matches", {
 })
 
 test_that("Bayesian One Sample T-Test table results match", {
-  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(2428.05675490473, 1.99678979420922e-06, 20, 8.97923547249084e-06,
-                           6))
+  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  jaspTools::expect_snapshot_table(table, "bayesian-one-sample-t-test")
 })
 
 test_that("Default Prior and Posterior plot matches", {

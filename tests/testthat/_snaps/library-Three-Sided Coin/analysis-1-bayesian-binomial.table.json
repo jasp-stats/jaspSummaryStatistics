@@ -1,0 +1,69 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Haldane, J. B. S. (1932). A note on inverse probability. Mathematical Proceedings of the Cambridge Philosophical Society, 28, 55-61.",
+    "Jeffreys, H. (1961). Theory of Probability. Oxford, Oxford University Press.",
+    "NA"
+  ],
+  "data": [
+    {
+      "BF": 103.14076772928766,
+      "failures": 868,
+      "pValue": 4.039254765475484e-48,
+      "proportion": 0.132,
+      "successes": 132,
+      "theta0": 0.3333
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Proportions tested against value: 0.3333."
+    }
+  ],
+  "name": "binomialContainer_bayesianBinomialTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "successes",
+        "title": "Successes",
+        "type": "integer"
+      },
+      {
+        "name": "failures",
+        "title": "Failures",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "proportion",
+        "title": "Proportion",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "theta0",
+        "title": "Test value",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "BF",
+        "title": "Log(BF₁₀)",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pValue",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Bayesian Binomial Test"
+}

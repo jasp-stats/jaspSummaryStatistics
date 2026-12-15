@@ -21,11 +21,14 @@ Imports:
   jaspDescriptives,
   SuppDists,
   bayesplay
+Suggests:
+  jaspTools (>= 0.21.0.9000)
 Remotes:
   AlexanderLyNL/bstats,
   jasp-stats/jaspBase,
   jasp-stats/jaspFrequencies,
   jasp-stats/jaspGraphs,
+  jasp-stats/jaspTools,
   jasp-stats/jaspRegression,
   jasp-stats/jaspTTests,
   jasp-stats/jaspAnova,

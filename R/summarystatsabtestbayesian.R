@@ -21,8 +21,11 @@ SummaryStatsABTestBayesianInternal <- function(jaspResults, dataset = NULL, opti
   ready <- options$n1 != 0 && options$n2 != 0
   
   ### READ DATA                ###
-  if (ready)
-    dataset <- list(y1 = options$y1, n1 = options$n1, y2 = options$y2, n2 = options$n2)
+  if (ready) {
+    # The shared backend reads its inputs through column selectors.
+    dataset <- data.frame(y1 = options$y1, n1 = options$n1, y2 = options$y2, n2 = options$n2)
+    options[names(dataset)] <- as.list(names(dataset))
+  }
   
   jaspFrequencies::.abTestMain(jaspResults, dataset, options, ready)
 }

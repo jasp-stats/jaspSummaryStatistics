@@ -1,0 +1,45 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "bf": 0.7837569756244247,
+      "prior": "Normal(0, 1)[0,Inf]"
+    },
+    {
+      "bf": 0.7545023799301988,
+      "prior": "Spike(0)"
+    },
+    {
+      "bf": 0.6917118889477561,
+      "prior": "Uniform(0, 1)"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Compared to Normal(0, 1)."
+    }
+  ],
+  "name": "summaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "prior",
+        "title": "Prior",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "bf",
+        "title": "BF₀₁",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}
