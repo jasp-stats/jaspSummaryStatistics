@@ -1,0 +1,331 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspSummaryStatistics 0.96.4\n"
+"POT-Creation-Date: 2026-04-25 03:32\n"
+"PO-Revision-Date: 2026-12-23 19:51+0000\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspsummarystatistics-r/et/>\n"
+"Language: et\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "BF%s"
+msgstr "BF%s"
+
+msgid "Log(BF%s)"
+msgstr "Log(BF%s)"
+
+msgid "t"
+msgstr "t"
+
+msgid "Bayesian Independent Samples T-Test"
+msgstr "Bayesi sõltumatute valimite t-test"
+
+msgid "n%s"
+msgstr "n%s"
+
+msgid "n"
+msgstr "n"
+
+msgid "error %%"
+msgstr "viga %%"
+
+msgid "p"
+msgstr "p"
+
+msgid "Proportional error estimate could not be computed."
+msgstr "Suhtelise vea hinnangut ei õnnestunud arvutada."
+
+msgid "Prior and Posterior"
+msgstr "Eel- ja järeljaotus"
+
+msgid "Plotting not possible: %s"
+msgstr "Graafiku joonistamine pole võimalik: %s"
+
+msgid "Bayes Factor Robustness Check"
+msgstr "Bayesi faktori robustsuse kontroll"
+
+msgid "Plotting not possible: Bayes factor robustness check plot currently not supported for informed prior."
+msgstr ""
+"Graafiku joonistamine pole võimalik: Bayesi faktori robustsuse kontrolli "
+"graafik ei ole informatiivse eeljaotuse korral praegu toetatud."
+
+msgid "Bayes factors could not be computed for 100 values of the prior."
+msgstr "Bayesi faktoreid ei õnnestunud eeljaotuse 100 väärtuse jaoks arvutada."
+
+msgid "max BF%s"
+msgstr "max BF%s"
+
+msgid "user prior"
+msgstr "kasutaja eeljaotus"
+
+msgid "wide prior"
+msgstr "lai eeljaotus"
+
+msgid "ultrawide prior"
+msgstr "ülilai eeljaotus"
+
+msgid "%1$s at r==%2$s"
+msgstr "%1$s, kui r==%2$s"
+
+msgid "Cauchy prior width"
+msgstr "Cauchy eeljaotuse laius"
+
+msgid "For all tests, the alternative hypothesis specifies that group 1 is greater than group 2."
+msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et rühm 1 on suurem kui "
+"rühm 2."
+
+msgid "For all tests, the alternative hypothesis specifies that the mean is greater than 0."
+msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et keskmine on suurem kui "
+"0."
+
+msgid "For all tests, the alternative hypothesis specifies that measure 1 is greater than measure 2."
+msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et mõõtmine 1 on suurem "
+"kui mõõtmine 2."
+
+msgid "For all tests, the alternative hypothesis specifies that group 1 is less than group 2."
+msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et rühm 1 on väiksem kui "
+"rühm 2."
+
+msgid "For all tests, the alternative hypothesis specifies that the mean is less than 0."
+msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et keskmine on väiksem "
+"kui 0."
+
+msgid "For all tests, the alternative hypothesis specifies that measure 1 is less than measure 2."
+msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et mõõtmine 1 on väiksem "
+"kui mõõtmine 2."
+
+msgid "Bayesian One Sample T-Test"
+msgstr "Bayesi ühe valimi t-test"
+
+msgid "Bayesian Paired Samples T-Test"
+msgstr "Bayesi paarisvalimite t-test"
+
+msgid "Not enough observations."
+msgstr "Vaatlusi pole piisavalt."
+
+msgid "Model Summary"
+msgstr "Mudeli kokkuvõte"
+
+msgid "Effect size"
+msgstr "Efekti suurus"
+
+msgid "Standard error"
+msgstr "Standardviga"
+
+msgid "Max %1$s"
+msgstr "Max %1$s"
+
+msgid "Default %1$s"
+msgstr "Vaikimisi %1$s"
+
+msgid "exp(Effect size)"
+msgstr "exp(efekti suurus)"
+
+msgid "Bayes Factor Robustness Plot"
+msgstr "Bayesi faktori robustsuse graafik"
+
+msgid "Bayes factor contours breaks could not be parsed into numbers."
+msgstr "Bayesi faktori kontuuride jaotisi ei saanud arvudena tõlgendada."
+
+msgid "Bayes factor contours breaks must be positive."
+msgstr "Bayesi faktori kontuuride jaotised peavad olema positiivsed."
+
+msgid "Bayes factor contours breaks must be increasing."
+msgstr "Bayesi faktori kontuuride jaotised peavad olema kasvavad."
+
+msgid "exp(Prior mean)"
+msgstr "exp(eeljaotuse keskmine)"
+
+msgid "Prior mean"
+msgstr "Eeljaotuse keskmine"
+
+msgid "Prior standard deviation"
+msgstr "Eeljaotuse standardhälve"
+
+msgid "The default Bayes factor is based on unit information prior corresponding to a %1$s effect size, a normal distribution with mean = 0 and sd = %2$s."
+msgstr ""
+"Vaikimisi Bayesi faktor põhineb ühikinformatsiooni eeljaotusel, mis vastab "
+"efekti suurusele %1$s: normaaljaotus, mille keskmine = 0 ja sd = %2$s."
+
+msgid "Bayesian Binomial Test"
+msgstr "Bayesi binoomtest"
+
+msgid "- *Bayes factor*: If one-sided test is requested:\n  - BF+0: Bayes factor that quantifies evidence for the one-sided alternative hypothesis that the population mean is larger than the test value\n  - BF-0: Bayes factor that quantifies evidence for the one-sided alternative hypothesis that the population mean is smaller than the test value\n- BF0+: Bayes factor that quantifies evidence for the null hypothesis relative to the one-sided alternative hypothesis that the population mean is larger than the test value\n- BF0-: Bayes factor that quantifies evidence for the null hypothesis relative to the one-sided alternative hypothesis that that the population mean is smaller than the test value\n  - **p**: p-value corresponding to t-statistic."
+msgstr ""
+"- *Bayesi faktor*: kui on valitud ühepoolne test:\n"
+"  - BF+0: Bayesi faktor, mis mõõdab tõendust ühepoolse alternatiivse "
+"hüpoteesi kasuks, et üldkogumi keskmine on testväärtusest suurem\n"
+"  - BF-0: Bayesi faktor, mis mõõdab tõendust ühepoolse alternatiivse "
+"hüpoteesi kasuks, et üldkogumi keskmine on testväärtusest väiksem\n"
+"- BF0+: Bayesi faktor, mis mõõdab tõendust nullhüpoteesi kasuks võrreldes "
+"ühepoolse alternatiivse hüpoteesiga, et üldkogumi keskmine on testväärtusest "
+"suurem\n"
+"- BF0-: Bayesi faktor, mis mõõdab tõendust nullhüpoteesi kasuks võrreldes "
+"ühepoolse alternatiivse hüpoteesiga, et üldkogumi keskmine on testväärtusest "
+"väiksem\n"
+"  - **p**: t-statistikule vastav p-väärtus."
+
+msgid "Successes"
+msgstr "Õnnestumised"
+
+msgid "Failures"
+msgstr "Ebaõnnestumised"
+
+msgid "Proportion"
+msgstr "Osakaal"
+
+msgid "Test value"
+msgstr "Testväärtus"
+
+msgid "Plotting not possible: Posterior too peaked!"
+msgstr ""
+"Graafiku joonistamine pole võimalik: järeljaotus on liiga terava tipuga!"
+
+msgid "Population proportion"
+msgstr "Üldkogumi osakaal"
+
+msgid "Plotting not possible: Cannot evaluate prior or posterior density!"
+msgstr ""
+"Graafiku joonistamine pole võimalik: eel- või järeljaotuse tihedust ei saa "
+"arvutada!"
+
+msgid "Proportions tested against value: %s."
+msgstr "Osakaale testiti väärtuse %s suhtes."
+
+msgid "For all tests, the alternative hypothesis specifies that the proportion is greater than %s."
+msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et osakaal on suurem kui "
+"%s."
+
+msgid "For all tests, the alternative hypothesis specifies that the proportion is less than %s."
+msgstr ""
+"Kõigi testide puhul väidab alternatiivne hüpotees, et osakaal on väiksem kui "
+"%s."
+
+msgid "Cannot test the hypothesis that the test value is greater than 1."
+msgstr "Hüpoteesi, et testväärtus on suurem kui 1, ei saa testida."
+
+msgid "Cannot test the hypothesis that the test value is less than 0."
+msgstr "Hüpoteesi, et testväärtus on väiksem kui 0, ei saa testida."
+
+msgid "Undefined hypothesis"
+msgstr "Määramata hüpotees"
+
+msgid "r"
+msgstr "r"
+
+msgid "tau"
+msgstr "tau"
+
+msgid "rho"
+msgstr "rho"
+
+msgid "%s%% Credible interval"
+msgstr "%s%% usutavusvahemik"
+
+msgid "Inferential Plots"
+msgstr "Järeldavad graafikud"
+
+msgid "Normal(%1$s, %2$s)"
+msgstr "Normal(%1$s, %2$s)"
+
+msgid "Student-t(%1$s, %2$s, %3$s)"
+msgstr "Student-t(%1$s, %2$s, %3$s)"
+
+msgid "Cauchy(%1$s, %2$s)"
+msgstr "Cauchy(%1$s, %2$s)"
+
+msgid "Beta(%1$s, %2$s)"
+msgstr "Beta(%1$s, %2$s)"
+
+msgid "Uniform(%1$s, %2$s)"
+msgstr "Uniform(%1$s, %2$s)"
+
+msgid "Spike(%1$s)"
+msgstr "Spike(%1$s)"
+
+msgid "Prior"
+msgstr "Eeljaotus"
+
+msgid "Compared to %1$s."
+msgstr "Võrreldes: %1$s."
+
+msgid "The variance parameter of the normal distribution is assumed to be known."
+msgstr "Eeldatakse, et normaaljaotuse dispersiooniparameeter on teada."
+
+msgid "Probability"
+msgstr "Tõenäosus"
+
+msgid "Density"
+msgstr "Tihedus"
+
+msgid "Model Comparison"
+msgstr "Mudelite võrdlus"
+
+msgid "Number of covariates"
+msgstr "Kovariaatide arv"
+
+msgid "R%s"
+msgstr "R%s"
+
+msgid "Robustness Plot"
+msgstr "Robustsuse graafik"
+
+msgid "r scale"
+msgstr "r-skaala"
+
+msgid "r scale used is: %s."
+msgstr "Kasutatud r-skaala: %s."
+
+msgid "n = %i"
+msgstr "n = %i"
+
+msgid "Bayesian Linear Regression"
+msgstr "Bayesi lineaarne regressioon"
+
+msgid "Number of Covariates must be less than N-1 (sample size minus 1)"
+msgstr "Kovariaatide arv peab olema väiksem kui N-1 (valimi maht miinus 1)"
+
+msgid "Input: When number of covariates for Alternative hypothesis is greater than that of Null hypothesis, the R%s has to be higher under Alternative than under Null hypothesis"
+msgstr ""
+"Sisend: kui alternatiivse hüpoteesi kovariaatide arv on suurem kui "
+"nullhüpoteesi oma, peab R%s olema alternatiivse hüpoteesi korral suurem kui "
+"nullhüpoteesi korral"
+
+msgid "Test Statistics"
+msgstr "Teststatistikud"
+
+msgid "Test"
+msgstr "Test"
+
+msgid "Statistic"
+msgstr "Statistik"
+
+msgid "df"
+msgstr "df"
+
+msgid "df1"
+msgstr "df1"
+
+msgid "df2"
+msgstr "df2"
+
+msgid "z"
+msgstr "z"
+
+msgid "χ²"
+msgstr "χ²"
+
+msgid "F"
+msgstr "F"
