@@ -1,0 +1,1048 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Language: et\n"
+"Last-Translator: Rauno Salupere <rauno.salupere@gmail.com>\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/jasp/"
+"jaspsummarystatistics-qml/et/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2026-12-23 19:51+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgctxt "Description|"
+msgid "Summary Statistics"
+msgstr "Kokkuvõtlikud statistikud"
+
+msgctxt "Description|"
+msgid "T-Tests"
+msgstr "T-testid"
+
+msgctxt "Description|"
+msgid "Bayesian Independent Samples T-Test"
+msgstr "Bayesi sõltumatute valimite t-test"
+
+msgctxt "Description|"
+msgid "S.S. Bayesian Independent Samples T-Test"
+msgstr "K.S. Bayesi sõltumatute valimite t-test"
+
+msgctxt "Description|"
+msgid "Bayesian Paired Samples T-Test"
+msgstr "Bayesi paarisvalimite t-test"
+
+msgctxt "Description|"
+msgid "S.S. Bayesian Paired Samples T-Test"
+msgstr "K.S. Bayesi paarisvalimite t-test"
+
+msgctxt "Description|"
+msgid "Bayesian One Sample T-Test"
+msgstr "Bayesi ühe valimi t-test"
+
+msgctxt "Description|"
+msgid "S.S. Bayesian One Sample T-Test"
+msgstr "K.S. Bayesi ühe valimi t-test"
+
+msgctxt "Description|"
+msgid "Regression"
+msgstr "Regressioon"
+
+msgctxt "Description|"
+msgid "Bayesian Correlation"
+msgstr "Bayesi korrelatsioon"
+
+msgctxt "Description|"
+msgid "S.S. Bayesian Correlation"
+msgstr "K.S. Bayesi korrelatsioon"
+
+msgctxt "Description|"
+msgid "Bayesian Linear Regression"
+msgstr "Bayesi lineaarne regressioon"
+
+msgctxt "Description|"
+msgid "S.S. Bayesian Linear Regression"
+msgstr "K.S. Bayesi lineaarne regressioon"
+
+msgctxt "Description|"
+msgid "Frequencies"
+msgstr "Sagedused"
+
+msgctxt "Description|"
+msgid "Bayesian Binomial Test"
+msgstr "Bayesi binoomtest"
+
+msgctxt "Description|"
+msgid "S.S. Bayesian Binomial Test"
+msgstr "K.S. Bayesi binoomtest"
+
+msgctxt "Description|"
+msgid "Bayesian A/B Test"
+msgstr "Bayesi A/B-test"
+
+msgctxt "Description|"
+msgid "S.S. Bayesian A/B Test"
+msgstr "K.S. Bayesi A/B-test"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Group 1"
+msgstr "Rühm 1"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Successes"
+msgstr "Õnnestumised"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Sample Size"
+msgstr "Valimi maht"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Group 2"
+msgstr "Rühm 2"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Normal Prior on Log Odds Ratio"
+msgstr "Logaritmitud šansside suhte normaalne eeljaotus"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "μ:"
+msgstr "μ:"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "σ:"
+msgstr "σ:"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Descriptives"
+msgstr "Kirjeldav statistika"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Prior and posterior"
+msgstr "Eel- ja järeljaotus"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Sequential analysis"
+msgstr "Sekventsiaalanalüüs"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Prior"
+msgstr "Eeljaotus"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Bayes factor robustness check"
+msgstr "Bayesi faktori robustsuse kontroll"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Order"
+msgstr "Järjestus"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Compare to best model"
+msgstr "Võrdle parima mudeliga"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Compare to null model"
+msgstr "Võrdle nullmudeliga"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Advanced Options"
+msgstr "Täpsemad valikud"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Prior Model Probability"
+msgstr "Mudeli eeltõenäosus"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Log odds ratio = 0"
+msgstr "Logaritmitud šansside suhe = 0"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Log odds ratio > 0"
+msgstr "Logaritmitud šansside suhe > 0"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Log odds ratio < 0"
+msgstr "Logaritmitud šansside suhe < 0"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Log odds ratio ≠ 0"
+msgstr "Logaritmitud šansside suhe ≠ 0"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Sampling"
+msgstr "Väljavõtmine"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "No. samples"
+msgstr "Väljavõtete arv"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Robustness Plot"
+msgstr "Robustsuse graafik"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "No. Steps"
+msgstr "Sammude arv"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "Step Range"
+msgstr "Sammude vahemik"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "lower:"
+msgstr "alumine:"
+
+msgctxt "SummaryStatsABTestBayesian|"
+msgid "upper:"
+msgstr "ülemine:"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Successes"
+msgstr "Õnnestumised"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Failures"
+msgstr "Ebaõnnestumised"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Test value"
+msgstr "Testväärtus"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Alt. Hypothesis"
+msgstr "Alt. hüpotees"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "≠ Test value"
+msgstr "≠ testväärtus"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "> Test value"
+msgstr "> testväärtus"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "< Test value"
+msgstr "< testväärtus"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Prior and posterior"
+msgstr "Eel- ja järeljaotus"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Additional info"
+msgstr "Lisateave"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Prior"
+msgstr "Eeljaotus"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Beta prior: parameter a"
+msgstr "Beetaeeljaotus: parameeter a"
+
+msgctxt "SummaryStatsBinomialTestBayesian|"
+msgid "Beta prior: parameter b"
+msgstr "Beetaeeljaotus: parameeter b"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Sample size"
+msgstr "Valimi maht"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Sample Correlation Coefficient"
+msgstr "Valimi korrelatsioonikordaja"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Pearson's r"
+msgstr "Pearsoni r"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Kendall's tau-b"
+msgstr "Kendalli tau-b"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Spearman's rho"
+msgstr "Spearmani rho"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Alt. Hypothesis"
+msgstr "Alt. hüpotees"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Correlated"
+msgstr "Korreleeritud"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Correlated positively"
+msgstr "Positiivselt korreleeritud"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Correlated negatively"
+msgstr "Negatiivselt korreleeritud"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Credible intervals"
+msgstr "Usutavusvahemikud"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Interval"
+msgstr "Vahemik"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Prior and posterior"
+msgstr "Eel- ja järeljaotus"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Estimation info"
+msgstr "Hindamise teave"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Testing info"
+msgstr "Testimise teave"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Bayes factor robustness check"
+msgstr "Bayesi faktori robustsuse kontroll"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Additional info"
+msgstr "Lisateave"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Prior"
+msgstr "Eeljaotus"
+
+msgctxt "SummaryStatsCorrelationBayesianPairs|"
+msgid "Stretched beta prior width"
+msgstr "Venitatud beetaeeljaotuse laius"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Sample size"
+msgstr "Valimi maht"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Null Model"
+msgstr "Nullmudel"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Number of covariates"
+msgstr "Kovariaatide arv"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "R-squared"
+msgstr "R-ruut"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Alternative Model"
+msgstr "Alternatiivne mudel"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Bayes factor robustness check"
+msgstr "Bayesi faktori robustsuse kontroll"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Additional info"
+msgstr "Lisateave"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Advanced Options"
+msgstr "Täpsemad valikud"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "Prior"
+msgstr "Eeljaotus"
+
+msgctxt "SummaryStatsRegressionLinearBayesian|"
+msgid "r scale covariates"
+msgstr "r-skaala, kovariaadid"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "t"
+msgstr "t"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Alt. Hypothesis"
+msgstr "Alt. hüpotees"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Group 1 ≠ Group 2"
+msgstr "Rühm 1 ≠ Rühm 2"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Group 1 > Group 2"
+msgstr "Rühm 1 > Rühm 2"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Group 1 < Group 2"
+msgstr "Rühm 1 < Rühm 2"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Prior and posterior"
+msgstr "Eel- ja järeljaotus"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Additional info"
+msgstr "Lisateave"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Bayes factor robustness check"
+msgstr "Bayesi faktori robustsuse kontroll"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "t"
+msgstr "t"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Alt. Hypothesis"
+msgstr "Alt. hüpotees"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "≠ Test value"
+msgstr "≠ testväärtus"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "> Test value"
+msgstr "> testväärtus"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "< Test value"
+msgstr "< testväärtus"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Prior and posterior"
+msgstr "Eel- ja järeljaotus"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Additional info"
+msgstr "Lisateave"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Bayes factor robustness check"
+msgstr "Bayesi faktori robustsuse kontroll"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "t"
+msgstr "t"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Alt. Hypothesis"
+msgstr "Alt. hüpotees"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Measure 1 ≠ Measure 2"
+msgstr "Mõõtmine 1 ≠ Mõõtmine 2"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Measure 1 > Measure 2"
+msgstr "Mõõtmine 1 > Mõõtmine 2"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Measure 1 < Measure 2"
+msgstr "Mõõtmine 1 < Mõõtmine 2"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Prior and posterior"
+msgstr "Eel- ja järeljaotus"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Additional info"
+msgstr "Lisateave"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Bayes factor robustness check"
+msgstr "Bayesi faktori robustsuse kontroll"
+
+msgctxt "Description|"
+msgid "Apply common Bayesian tests from sufficient statistics"
+msgstr "Rakenda levinud Bayesi teste piisavate statistikute põhjal"
+
+msgctxt "Description|"
+msgid "Miscellaneous"
+msgstr "Muud"
+
+msgctxt "Description|"
+msgid "General Bayesian Tests"
+msgstr "Üldised Bayesi testid"
+
+msgctxt "Description|"
+msgid "S.S. General Bayesian Tests"
+msgstr "K.S. üldised Bayesi testid"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Likelihood"
+msgstr "Tõepära"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Normal"
+msgstr "Normaalne"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Student-t"
+msgstr "Studenti t"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Binomial"
+msgstr "Binoomjaotus"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Non-central t"
+msgstr "Mittetsentraalne t"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Mean"
+msgstr "Keskmine"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "t-statistic"
+msgstr "t-statistik"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "d"
+msgstr "d"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "SE"
+msgstr "SE"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Successes"
+msgstr "Õnnestumised"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Observations"
+msgstr "Vaatlused"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Null Hypothesis"
+msgstr "Nullhüpotees"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Distribution"
+msgstr "Jaotus"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Parameters"
+msgstr "Parameetrid"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Truncation"
+msgstr "Kärpimine"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Spike(x₀)"
+msgstr "Spike(x₀)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Normal(μ,σ)"
+msgstr "Normal(μ,σ)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Student-t(μ,σ,v)"
+msgstr "Student-t(μ,σ,v)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Cauchy(x₀,θ)"
+msgstr "Cauchy(x₀,θ)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Beta(α,β)"
+msgstr "Beta(α,β)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Uniform(a,b)"
+msgstr "Uniform(a,b)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "lower"
+msgstr "alumine"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "upper"
+msgstr "ülemine"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Alternative Hypothesis"
+msgstr "Alternatiivne hüpotees"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Priors"
+msgstr "Eeljaotused"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Prior predictions"
+msgstr "Eeljaotuse prognoosid"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Posteriors"
+msgstr "Järeljaotused"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "df"
+msgstr "df"
+
+msgctxt "Description|"
+msgid "Bayesian Z-Test"
+msgstr "Bayesi Z-test"
+
+msgctxt "Description|"
+msgid "S.S. Bayesian Z-Test"
+msgstr "K.S. Bayesi Z-test"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Data"
+msgstr "Andmed"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Effect size & SE"
+msgstr "Efekti suurus ja SE"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Effect size & CI"
+msgstr "Efekti suurus ja CI"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Effect size & CI (log)"
+msgstr "Efekti suurus ja CI (log)"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Effect size, SD & N"
+msgstr "Efekti suurus, SD ja N"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Effect size log"
+msgstr "Efekti suurus, log"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Effect size"
+msgstr "Efekti suurus"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "SE"
+msgstr "SE"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Sd"
+msgstr "Sd"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "N"
+msgstr "N"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Confidence interval log"
+msgstr "Usaldusvahemik, log"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Confidence interval"
+msgstr "Usaldusvahemik"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "lower"
+msgstr "alumine"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "upper"
+msgstr "ülemine"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Alt. Hypothesis"
+msgstr "Alt. hüpotees"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "≠ Test value"
+msgstr "≠ testväärtus"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "> Test value"
+msgstr "> testväärtus"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "< Test value"
+msgstr "< testväärtus"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Prior Distribution"
+msgstr "Eeljaotus"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Normal   mean:"
+msgstr "Normaaljaotus   keskmine:"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "std"
+msgstr "standardhälve"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Default Bayes factor"
+msgstr "Vaikimisi Bayesi faktor"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Select effect size"
+msgstr "Vali efekti suurus"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Cohen's d"
+msgstr "Coheni d"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "log(OR)"
+msgstr "log(OR)"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "log(HR)"
+msgstr "log(HR)"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Custom"
+msgstr "Kohandatud"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Unit information SD"
+msgstr "Ühikinformatsiooni SD"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Plots"
+msgstr "Graafikud"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Prior and posterior"
+msgstr "Eel- ja järeljaotus"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Additional info"
+msgstr "Lisateave"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Bayes factor robustness check"
+msgstr "Bayesi faktori robustsuse kontroll"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Prior mean   min:"
+msgstr "Eeljaotuse keskmine   min:"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "max:"
+msgstr "max:"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Prior std\tmin:"
+msgstr "Eeljaotuse standardhälve\tmin:"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "max"
+msgstr "max"
+
+msgctxt "SummaryStatsBayesianZTest|"
+msgid "Specify Bayes factor contours"
+msgstr "Määra Bayesi faktori kontuurid"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Sample size group 1"
+msgstr "Valimi maht, rühm 1"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Sample size"
+msgstr "Valimi maht"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Sample size"
+msgstr "Valimi maht"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Sample size group 2"
+msgstr "Valimi maht, rühm 2"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Non-central d (one-sample)"
+msgstr "Mittetsentraalne d (üks valim)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Non-central d (two-sample)"
+msgstr "Mittetsentraalne d (kaks valimit)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Observations (Group 1)"
+msgstr "Vaatlused (rühm 1)"
+
+msgctxt "SummaryStatsGeneralBayesianTests|"
+msgid "Observations (Group 2)"
+msgstr "Vaatlused (rühm 2)"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Cohen's d"
+msgstr "Coheni d"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Mean 1"
+msgstr "Keskmine 1"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "SD 1"
+msgstr "SD 1"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Mean 2"
+msgstr "Keskmine 2"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "SD 2"
+msgstr "SD 2"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Input Type"
+msgstr "Sisestusviis"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "t and Sample Sizes"
+msgstr "t ja valimite mahud"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Cohen's d and Sample Sizes"
+msgstr "Coheni d ja valimite mahud"
+
+msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
+msgid "Means, SDs, and Sample Sizes"
+msgstr "Keskmised, SD-d ja valimite mahud"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Cohen's d"
+msgstr "Coheni d"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Mean"
+msgstr "Keskmine"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "SD"
+msgstr "SD"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Test value"
+msgstr "Testväärtus"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Input Type"
+msgstr "Sisestusviis"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "t and Sample Size"
+msgstr "t ja valimi maht"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Cohen's d and Sample Size"
+msgstr "Coheni d ja valimi maht"
+
+msgctxt "SummaryStatsTTestBayesianOneSample|"
+msgid "Mean, SD, and Sample Size"
+msgstr "Keskmine, SD ja valimi maht"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Cohen's d"
+msgstr "Coheni d"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Mean difference"
+msgstr "Keskmine erinevus"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "SD"
+msgstr "SD"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Input Type"
+msgstr "Sisestusviis"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "t and Sample Size"
+msgstr "t ja valimi maht"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Cohen's d and Sample Size"
+msgstr "Coheni d ja valimi maht"
+
+msgctxt "SummaryStatsTTestBayesianPairedSamples|"
+msgid "Mean Diff., SD, and Sample Size"
+msgstr "Keskmine erinevus, SD ja valimi maht"
+
+msgctxt "Description|"
+msgid "Classical"
+msgstr "Klassikaline"
+
+msgctxt "Description|"
+msgid "Test Statistics"
+msgstr "Teststatistikud"
+
+msgctxt "Description|"
+msgid "S.S. Test Statistics"
+msgstr "K.S. teststatistikud"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Test Type"
+msgstr "Testi tüüp"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Select the type of statistical test to analyze"
+msgstr "Valige analüüsitava statistilise testi tüüp"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "z-test"
+msgstr "z-test"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Use when population standard deviation is known"
+msgstr "Kasutage, kui üldkogumi standardhälve on teada"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Test statistic:"
+msgstr "Teststatistik:"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Enter the calculated z-statistic value"
+msgstr "Sisestage arvutatud z-statistiku väärtus"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "t-test"
+msgstr "t-test"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid ""
+"Use when sample standard deviation is used to estimate population standard "
+"deviation"
+msgstr ""
+"Kasutage, kui üldkogumi standardhälvet hinnatakse valimi standardhälbe põhjal"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Enter the calculated t-statistic value"
+msgstr "Sisestage arvutatud t-statistiku väärtus"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "df:"
+msgstr "df:"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Enter the degrees of freedom for the t-test"
+msgstr "Sisestage t-testi vabadusastmed"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "χ² test"
+msgstr "χ²-test"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Use for goodness of fit or independence tests"
+msgstr "Kasutage sobivuse või sõltumatuse testide puhul"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Enter the calculated chi-squared statistic value"
+msgstr "Sisestage arvutatud hii-ruut-statistiku väärtus"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Enter the degrees of freedom for the chi-squared test"
+msgstr "Sisestage hii-ruut-testi vabadusastmed"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "F-test"
+msgstr "F-test"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Use for comparing variances or in ANOVA"
+msgstr "Kasutage dispersioonide võrdlemiseks või ANOVA puhul"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Enter the calculated F-statistic value"
+msgstr "Sisestage arvutatud F-statistiku väärtus"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Numerator df:"
+msgstr "Lugeja df:"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Enter the numerator degrees of freedom"
+msgstr "Sisestage lugeja vabadusastmed"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Denominator df:"
+msgstr "Nimetaja df:"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Enter the denominator degrees of freedom"
+msgstr "Sisestage nimetaja vabadusastmed"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Alternative Hypothesis"
+msgstr "Alternatiivne hüpotees"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid ""
+"Choose the direction of the alternative hypothesis for directional tests"
+msgstr "Valige suunatud testide alternatiivse hüpoteesi suund"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Two-sided"
+msgstr "Kahepoolne"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Test if the parameter differs from the null value in either direction"
+msgstr "Testib, kas parameeter erineb nullväärtusest kummaski suunas"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Greater"
+msgstr "Suurem"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Test if the parameter is greater than the null value"
+msgstr "Testib, kas parameeter on nullväärtusest suurem"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Less"
+msgstr "Väiksem"
+
+msgctxt "SummaryStatsTestStatistics|"
+msgid "Test if the parameter is less than the null value"
+msgstr "Testib, kas parameeter on nullväärtusest väiksem"
+
+msgctxt "DataLibrary|"
+msgid "Three-Sided Coin"
+msgstr "Kolme küljega münt"
+
+msgctxt "DataLibrary|"
+msgid ""
+"The number of times that each of two experimental coins landed on its edge "
+"(out of 1,000 tosses).  <br><br> The example JASP file demonstrates the use "
+"of a Bayesian binomial test using summary statistics.<br><br> <i>Data "
+"collected by Matthew Parker.</i>"
+msgstr ""
+"Kordade arv, mil kumbki kahest katsemündist maandus servale (1000 viskest).  "
+"<br><br> JASP-i näidisfail demonstreerib Bayesi binoomtesti kasutamist "
+"kokkuvõtlike statistikute põhjal.<br><br> <i>Andmed kogus Matthew Parker.</i>"
