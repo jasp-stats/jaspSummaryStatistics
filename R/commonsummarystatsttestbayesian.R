@@ -203,7 +203,7 @@
     container <- createJaspContainer()
     # add dependencies for main table (i.e., when does it have to recompute values for the main table)
     container$dependOn(c("tStatistic", "sampleSizeGroupOne", "sampleSizeGroupTwo", "sampleSize", "alternative", "bayesFactorType", # standard entries
-                         "mean", "sd", "meanDifference", "sdDifference", "mean1", "mean2", "sd1", "sd2", "cohensD", "inputType",
+                         "mean", "sd", "meanDifference", "sdDifference", "mean1", "mean2", "sd1", "sd2", "cohensD", "inputType", "testValue",
                          "defaultStandardizedEffectSize" , "informativeStandardizedEffectSize",        # informative or default
                          "priorWidth"                    , "effectSizeStandardized",                   # default prior
                          "informativeCauchyLocation"     , "informativeCauchyScale",                   # informed cauchy priors
@@ -218,7 +218,9 @@
     return(container[["stateSummaryStatsTTestResults"]]$object)
 
   # Otherwise: create the empty table before executing the analysis
-  alternativeList <- .alternativeTypeSummaryStatsTTest(options$alternative, options$bayesFactorType, analysis)
+  # the test value only applies to the one sample t-test with mean and SD input
+  testValue       <- if (analysis == "oneSample" && options[["inputType"]] == "meanAndSD") options[["testValue"]] else 0
+  alternativeList <- .alternativeTypeSummaryStatsTTest(options$alternative, options$bayesFactorType, analysis, testValue)
 
   container[["ttestTable"]] <- .summaryStatsTTestTableMain(options, alternativeList)
 
@@ -594,7 +596,7 @@
 }
 
 # helper functions for One Sample and Paired Samples T-Test
-.alternativeTypeSummaryStatsTTest <- function(alternative_option, bayesFactorType, analysis) {
+.alternativeTypeSummaryStatsTTest <- function(alternative_option, bayesFactorType, analysis, testValue = 0) {
 
   if (alternative_option == "twoSided" || alternative_option == "twoSided") {
 
@@ -611,7 +613,7 @@
 
     message <- switch (analysis,
                        "independentSamples" = gettext("For all tests, the alternative hypothesis specifies that group 1 is greater than group 2."),
-                       "oneSample"          = gettext("For all tests, the alternative hypothesis specifies that the mean is greater than 0."),
+                       "oneSample"          = gettextf("For all tests, the alternative hypothesis specifies that the mean is greater than %s.", format(testValue, drop0trailing = TRUE)),
                        "pairedSamples"      = gettext("For all tests, the alternative hypothesis specifies that measure 1 is greater than measure 2.")
     )
 
@@ -623,7 +625,7 @@
 
     message <- switch (analysis,
                           "independentSamples" = gettext("For all tests, the alternative hypothesis specifies that group 1 is less than group 2."),
-                          "oneSample"          = gettext("For all tests, the alternative hypothesis specifies that the mean is less than 0."),
+                          "oneSample"          = gettextf("For all tests, the alternative hypothesis specifies that the mean is less than %s.", format(testValue, drop0trailing = TRUE)),
                           "pairedSamples"      = gettext("For all tests, the alternative hypothesis specifies that measure 1 is less than measure 2.")
     )
 

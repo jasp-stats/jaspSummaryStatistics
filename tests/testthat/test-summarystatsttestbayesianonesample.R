@@ -72,3 +72,48 @@ test_that("Informative Cauchy Prior and Posterior plot matches", {
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
   jaspTools::expect_equal_plots(testPlot, "prior-and-posterior-informative")
 })
+
+getOneSidedFootnote <- function(options) {
+  results <- jaspTools::runAnalysis("SummaryStatsTTestBayesianOneSample", NULL, options)
+  table <- results[["results"]][["ttestContainer"]][["collection"]][["ttestContainer_ttestTable"]]
+  table[["footnotes"]][[1]][["text"]]
+}
+
+test_that("One-sided footnote names the test value with mean and SD input", {
+  # jasp-issues#4268: with mean, SD and test value 1, "> Test value" tests whether the mean is greater than 1
+  options <- jaspTools::analysisOptions("SummaryStatsTTestBayesianOneSample")
+  options$inputType   <- "meanAndSD"
+  options$mean        <- 1.5
+  options$sd          <- 1
+  options$sampleSize  <- 20
+
+  options$testValue   <- 1
+  options$alternative <- "greater"
+  expect_identical(getOneSidedFootnote(options), "For all tests, the alternative hypothesis specifies that the mean is greater than 1.")
+
+  options$testValue   <- 2.5
+  options$alternative <- "less"
+  expect_identical(getOneSidedFootnote(options), "For all tests, the alternative hypothesis specifies that the mean is less than 2.5.")
+})
+
+test_that("One-sided footnote says 0 with test value 0 and with the other input types", {
+  # the test value field is shown and used only with mean and SD input; a value left in it is ignored otherwise
+  options <- jaspTools::analysisOptions("SummaryStatsTTestBayesianOneSample")
+  options$inputType   <- "meanAndSD"
+  options$mean        <- 1.5
+  options$sd          <- 1
+  options$sampleSize  <- 20
+  options$testValue   <- 0
+  options$alternative <- "greater"
+  expect_identical(getOneSidedFootnote(options), "For all tests, the alternative hypothesis specifies that the mean is greater than 0.")
+
+  options$testValue   <- 1
+  options$alternative <- "less"
+  options$inputType   <- "tAndN"
+  options$tStatistic  <- 2.3
+  expect_identical(getOneSidedFootnote(options), "For all tests, the alternative hypothesis specifies that the mean is less than 0.")
+
+  options$inputType   <- "cohensD"
+  options$cohensD     <- 0.5
+  expect_identical(getOneSidedFootnote(options), "For all tests, the alternative hypothesis specifies that the mean is less than 0.")
+})
