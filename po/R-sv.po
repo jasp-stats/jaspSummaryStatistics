@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspSummaryStatistics 0.96.4\n"
 "POT-Creation-Date: 2026-04-25 03:32\n"
-"PO-Revision-Date: 2027-01-02 09:24+0000\n"
+"PO-Revision-Date: 2027-01-02 10:11+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -30,7 +30,7 @@ msgid "n%s"
 msgstr "n%s"
 
 msgid "n"
-msgstr ""
+msgstr "n"
 
 msgid "error %%"
 msgstr "fel %%"
@@ -42,13 +42,13 @@ msgid "Proportional error estimate could not be computed."
 msgstr "Det relativa felet kunde inte skattas."
 
 msgid "Prior and Posterior"
-msgstr ""
+msgstr "Prior- och posteriorfördelning"
 
 msgid "Plotting not possible: %s"
-msgstr ""
+msgstr "Det gick inte att rita diagrammet: %s"
 
 msgid "Bayes Factor Robustness Check"
-msgstr ""
+msgstr "Robusthetskontroll av Bayesfaktorn"
 
 msgid "Plotting not possible: Bayes factor robustness check plot currently not supported for informed prior."
 msgstr ""
@@ -62,7 +62,7 @@ msgid "max BF%s"
 msgstr "max BF%s"
 
 msgid "user prior"
-msgstr ""
+msgstr "användarens priorfördelning"
 
 msgid "wide prior"
 msgstr "bred priorfördelning"
@@ -114,7 +114,7 @@ msgid "Effect size"
 msgstr "Effektstorlek"
 
 msgid "Standard error"
-msgstr ""
+msgstr "Standardfel"
 
 msgid "Max %1$s"
 msgstr "Max %1$s"
@@ -244,7 +244,7 @@ msgid "Spike(%1$s)"
 msgstr "Punktmassa(%1$s)"
 
 msgid "Prior"
-msgstr ""
+msgstr "Priorfördelning"
 
 msgid "Compared to %1$s."
 msgstr "Jämfört med %1$s."
@@ -301,13 +301,13 @@ msgid "Statistic"
 msgstr "Teststatistika"
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "df1"
-msgstr ""
+msgstr "fg1"
 
 msgid "df2"
-msgstr ""
+msgstr "fg2"
 
 msgid "z"
 msgstr "z"
@@ -316,4 +316,4 @@ msgid "χ²"
 msgstr "χ²"
 
 msgid "F"
-msgstr ""
+msgstr "F"
