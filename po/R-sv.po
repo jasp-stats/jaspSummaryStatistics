@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspSummaryStatistics 0.96.4\n"
 "POT-Creation-Date: 2026-04-25 03:32\n"
-"PO-Revision-Date: 2027-01-02 09:10+0000\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -15,7 +15,7 @@ msgstr ""
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "BF%s"
-msgstr ""
+msgstr "BF%s"
 
 msgid "Log(BF%s)"
 msgstr "Log(BF%s)"
@@ -33,7 +33,7 @@ msgid "n"
 msgstr ""
 
 msgid "error %%"
-msgstr ""
+msgstr "fel %%"
 
 msgid "p"
 msgstr "p"
@@ -59,22 +59,22 @@ msgid "Bayes factors could not be computed for 100 values of the prior."
 msgstr "Bayesfaktorer kunde inte beräknas för 100 priorvärden."
 
 msgid "max BF%s"
-msgstr ""
+msgstr "max BF%s"
 
 msgid "user prior"
 msgstr ""
 
 msgid "wide prior"
-msgstr ""
+msgstr "bred priorfördelning"
 
 msgid "ultrawide prior"
-msgstr ""
+msgstr "mycket bred priorfördelning"
 
 msgid "%1$s at r==%2$s"
-msgstr ""
+msgstr "%1$s vid r==%2$s"
 
 msgid "Cauchy prior width"
-msgstr ""
+msgstr "Bredd för Cauchy-priorfördelningen"
 
 msgid "For all tests, the alternative hypothesis specifies that group 1 is greater than group 2."
 msgstr ""
@@ -126,7 +126,7 @@ msgid "exp(Effect size)"
 msgstr "exp(Effektstorlek)"
 
 msgid "Bayes Factor Robustness Plot"
-msgstr ""
+msgstr "Robusthetsdiagram för Bayesfaktorn"
 
 msgid "Bayes factor contours breaks could not be parsed into numbers."
 msgstr "Gränsvärdena för Bayesfaktorns konturer kunde inte tolkas som tal."
@@ -186,7 +186,7 @@ msgid "Plotting not possible: Posterior too peaked!"
 msgstr "Diagram kan inte ritas: posteriorfördelningen är för spetsig!"
 
 msgid "Population proportion"
-msgstr ""
+msgstr "Populationsandel"
 
 msgid "Plotting not possible: Cannot evaluate prior or posterior density!"
 msgstr ""
@@ -208,16 +208,16 @@ msgid "Cannot test the hypothesis that the test value is less than 0."
 msgstr ""
 
 msgid "Undefined hypothesis"
-msgstr ""
+msgstr "Odefinierad hypotes"
 
 msgid "r"
-msgstr ""
+msgstr "r"
 
 msgid "tau"
-msgstr ""
+msgstr "tau"
 
 msgid "rho"
-msgstr ""
+msgstr "rho"
 
 msgid "%s%% Credible interval"
 msgstr "%s %% kredibilitetsintervall"
@@ -226,13 +226,13 @@ msgid "Inferential Plots"
 msgstr ""
 
 msgid "Normal(%1$s, %2$s)"
-msgstr ""
+msgstr "Normal(%1$s, %2$s)"
 
 msgid "Student-t(%1$s, %2$s, %3$s)"
 msgstr "Student-t(%1$s, %2$s, %3$s)"
 
 msgid "Cauchy(%1$s, %2$s)"
-msgstr ""
+msgstr "Cauchy(%1$s, %2$s)"
 
 msgid "Beta(%1$s, %2$s)"
 msgstr "Beta(%1$s, %2$s)"
@@ -256,10 +256,10 @@ msgid "Probability"
 msgstr "Sannolikhet"
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Model Comparison"
-msgstr ""
+msgstr "Modelljämförelse"
 
 msgid "Number of covariates"
 msgstr ""
@@ -271,7 +271,7 @@ msgid "Robustness Plot"
 msgstr ""
 
 msgid "r scale"
-msgstr ""
+msgstr "r-skala"
 
 msgid "r scale used is: %s."
 msgstr "Den använda r-skalan är: %s."
@@ -313,7 +313,7 @@ msgid "z"
 msgstr ""
 
 msgid "χ²"
-msgstr ""
+msgstr "χ²"
 
 msgid "F"
 msgstr ""
