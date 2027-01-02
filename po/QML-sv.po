@@ -5,9 +5,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
 "Language: sv\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspsummarystatistics-qml/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
 msgid "Summary Statistics"
@@ -15,31 +19,31 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "T-Tests"
-msgstr ""
+msgstr "t-test"
 
 msgctxt "Description|"
 msgid "Bayesian Independent Samples T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för oberoende stickprov"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Independent Samples T-Test"
-msgstr ""
+msgstr "S.S. Bayesianskt t-test för oberoende stickprov"
 
 msgctxt "Description|"
 msgid "Bayesian Paired Samples T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för parade stickprov"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Paired Samples T-Test"
-msgstr ""
+msgstr "S.S. Bayesianskt t-test för parade stickprov"
 
 msgctxt "Description|"
 msgid "Bayesian One Sample T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för ett stickprov"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian One Sample T-Test"
-msgstr ""
+msgstr "S.S. Bayesianskt t-test för ett stickprov"
 
 msgctxt "Description|"
 msgid "Regression"
@@ -47,39 +51,39 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "Bayesian Correlation"
-msgstr ""
+msgstr "Bayesiansk korrelation"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Correlation"
-msgstr ""
+msgstr "S.S. Bayesiansk korrelation"
 
 msgctxt "Description|"
 msgid "Bayesian Linear Regression"
-msgstr ""
+msgstr "Bayesiansk linjär regression"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Linear Regression"
-msgstr ""
+msgstr "S.S. Bayesiansk linjär regression"
 
 msgctxt "Description|"
 msgid "Frequencies"
-msgstr ""
+msgstr "Frekvenser"
 
 msgctxt "Description|"
 msgid "Bayesian Binomial Test"
-msgstr ""
+msgstr "Bayesianskt binomialtest"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Binomial Test"
-msgstr ""
+msgstr "S.S. Bayesianskt binomialtest"
 
 msgctxt "Description|"
 msgid "Bayesian A/B Test"
-msgstr ""
+msgstr "Bayesianskt A/B-test"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian A/B Test"
-msgstr ""
+msgstr "S.S. Bayesianskt A/B-test"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Group 1"
@@ -99,15 +103,15 @@ msgstr ""
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Normal Prior on Log Odds Ratio"
-msgstr ""
+msgstr "Normalprior för logaritmerad oddskvot"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "μ:"
-msgstr ""
+msgstr "μ:"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "σ:"
-msgstr ""
+msgstr "σ:"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Descriptives"
@@ -143,7 +147,7 @@ msgstr ""
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Compare to null model"
-msgstr ""
+msgstr "Jämför med nollmodellen"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Advanced Options"
@@ -155,19 +159,19 @@ msgstr ""
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Log odds ratio = 0"
-msgstr ""
+msgstr "Logaritmerad oddskvot = 0"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Log odds ratio > 0"
-msgstr ""
+msgstr "Logaritmerad oddskvot > 0"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Log odds ratio < 0"
-msgstr ""
+msgstr "Logaritmerad oddskvot < 0"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Log odds ratio ≠ 0"
-msgstr ""
+msgstr "Logaritmerad oddskvot ≠ 0"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Sampling"
@@ -179,23 +183,23 @@ msgstr ""
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Robustness Plot"
-msgstr ""
+msgstr "Robusthetsdiagram"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "No. Steps"
-msgstr ""
+msgstr "Antal steg"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Step Range"
-msgstr ""
+msgstr "Stegintervall"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "lower:"
-msgstr ""
+msgstr "nedre:"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "upper:"
-msgstr ""
+msgstr "övre:"
 
 msgctxt "SummaryStatsBinomialTestBayesian|"
 msgid "Successes"
@@ -207,7 +211,7 @@ msgstr ""
 
 msgctxt "SummaryStatsBinomialTestBayesian|"
 msgid "Test value"
-msgstr ""
+msgstr "Testvärde"
 
 msgctxt "SummaryStatsBinomialTestBayesian|"
 msgid "Alt. Hypothesis"
@@ -263,7 +267,7 @@ msgstr ""
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Kendall's tau-b"
-msgstr ""
+msgstr "Kendalls tau-b"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Spearman's rho"
@@ -279,11 +283,11 @@ msgstr ""
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Correlated positively"
-msgstr ""
+msgstr "Positivt korrelerade"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Correlated negatively"
-msgstr ""
+msgstr "Negativt korrelerade"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Credible intervals"
@@ -303,11 +307,11 @@ msgstr ""
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Estimation info"
-msgstr ""
+msgstr "Skattningsinformation"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Testing info"
-msgstr ""
+msgstr "Testinformation"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Bayes factor robustness check"
@@ -331,11 +335,11 @@ msgstr ""
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "Null Model"
-msgstr ""
+msgstr "Nollmodell"
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "Number of covariates"
-msgstr ""
+msgstr "Antal kovariater"
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "R-squared"
@@ -343,7 +347,7 @@ msgstr ""
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "Alternative Model"
-msgstr ""
+msgstr "Alternativmodell"
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "Plots"
@@ -367,7 +371,7 @@ msgstr ""
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "r scale covariates"
-msgstr ""
+msgstr "r-skala för kovariater"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "t"
@@ -379,15 +383,15 @@ msgstr ""
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Group 1 ≠ Group 2"
-msgstr ""
+msgstr "Grupp 1 ≠ Grupp 2"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Group 1 > Group 2"
-msgstr ""
+msgstr "Grupp 1 > Grupp 2"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Group 1 < Group 2"
-msgstr ""
+msgstr "Grupp 1 < Grupp 2"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Plots"
@@ -479,19 +483,19 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "Apply common Bayesian tests from sufficient statistics"
-msgstr ""
+msgstr "Använd vanliga bayesianska test utifrån sammanfattande statistik"
 
 msgctxt "Description|"
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Övrigt"
 
 msgctxt "Description|"
 msgid "General Bayesian Tests"
-msgstr ""
+msgstr "Allmänna bayesianska test"
 
 msgctxt "Description|"
 msgid "S.S. General Bayesian Tests"
-msgstr ""
+msgstr "S.S. Allmänna bayesianska test"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Likelihood"
@@ -511,7 +515,7 @@ msgstr ""
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Non-central t"
-msgstr ""
+msgstr "Icke-central t"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Mean"
@@ -523,7 +527,7 @@ msgstr ""
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "d"
-msgstr ""
+msgstr "d"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "SE"
@@ -539,7 +543,7 @@ msgstr ""
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Null Hypothesis"
-msgstr ""
+msgstr "Nollhypotes"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Distribution"
@@ -587,7 +591,7 @@ msgstr ""
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Alternative Hypothesis"
-msgstr ""
+msgstr "Alternativhypotes"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Plots"
@@ -599,11 +603,11 @@ msgstr ""
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Prior predictions"
-msgstr ""
+msgstr "Priorprediktioner"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Posteriors"
-msgstr ""
+msgstr "Posteriorfördelningar"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "df"
@@ -611,11 +615,11 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "Bayesian Z-Test"
-msgstr ""
+msgstr "Bayesianskt z-test"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Z-Test"
-msgstr ""
+msgstr "S.S. Bayesianskt z-test"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Data"
@@ -623,23 +627,23 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Effect size & SE"
-msgstr ""
+msgstr "Effektstorlek och medelfel"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Effect size & CI"
-msgstr ""
+msgstr "Effektstorlek och konfidensintervall"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Effect size & CI (log)"
-msgstr ""
+msgstr "Effektstorlek och konfidensintervall (log)"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Effect size, SD & N"
-msgstr ""
+msgstr "Effektstorlek, standardavvikelse och N"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Effect size log"
-msgstr ""
+msgstr "Logaritmerad effektstorlek"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Effect size"
@@ -651,7 +655,7 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Sd"
-msgstr ""
+msgstr "Standardavvikelse"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "N"
@@ -659,7 +663,7 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Confidence interval log"
-msgstr ""
+msgstr "Logaritmerat konfidensintervall"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Confidence interval"
@@ -695,19 +699,19 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Normal   mean:"
-msgstr ""
+msgstr "Normal   medelvärde:"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "std"
-msgstr ""
+msgstr "standardavvikelse"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Default Bayes factor"
-msgstr ""
+msgstr "Förvald Bayesfaktor"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Select effect size"
-msgstr ""
+msgstr "Välj effektstorlek"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Cohen's d"
@@ -715,11 +719,11 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "log(OR)"
-msgstr ""
+msgstr "log(OR)"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "log(HR)"
-msgstr ""
+msgstr "log(HR)"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Custom"
@@ -727,7 +731,7 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Unit information SD"
-msgstr ""
+msgstr "Standardavvikelse för enhetsinformation"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Plots"
@@ -747,7 +751,7 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Prior mean   min:"
-msgstr ""
+msgstr "Priormedelvärde   min:"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "max:"
@@ -755,7 +759,7 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Prior std\tmin:"
-msgstr ""
+msgstr "Priorstandardavvikelse\tmin:"
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "max"
@@ -763,7 +767,7 @@ msgstr ""
 
 msgctxt "SummaryStatsBayesianZTest|"
 msgid "Specify Bayes factor contours"
-msgstr ""
+msgstr "Ange Bayesfaktorns konturer"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Sample size group 1"
@@ -783,19 +787,19 @@ msgstr ""
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Non-central d (one-sample)"
-msgstr ""
+msgstr "Icke-central d (ett stickprov)"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Non-central d (two-sample)"
-msgstr ""
+msgstr "Icke-central d (två stickprov)"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Observations (Group 1)"
-msgstr ""
+msgstr "Observationer (grupp 1)"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Observations (Group 2)"
-msgstr ""
+msgstr "Observationer (grupp 2)"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Cohen's d"
@@ -899,49 +903,51 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "Test Statistics"
-msgstr ""
+msgstr "Teststatistika"
 
 msgctxt "Description|"
 msgid "S.S. Test Statistics"
-msgstr ""
+msgstr "S.S. Teststatistika"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Test Type"
-msgstr ""
+msgstr "Testtyp"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Select the type of statistical test to analyze"
-msgstr ""
+msgstr "Välj vilken typ av statistiskt test som ska analyseras"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "z-test"
-msgstr ""
+msgstr "z-test"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Use when population standard deviation is known"
-msgstr ""
+msgstr "Använd när populationens standardavvikelse är känd"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Test statistic:"
-msgstr ""
+msgstr "Teststatistika:"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Enter the calculated z-statistic value"
-msgstr ""
+msgstr "Ange den beräknade z-statistikan"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "t-test"
-msgstr ""
+msgstr "t-test"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid ""
 "Use when sample standard deviation is used to estimate population standard "
 "deviation"
 msgstr ""
+"Använd när stickprovets standardavvikelse används för att skatta "
+"populationens standardavvikelse"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Enter the calculated t-statistic value"
-msgstr ""
+msgstr "Ange den beräknade t-statistikan"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "df:"
@@ -949,51 +955,51 @@ msgstr ""
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Enter the degrees of freedom for the t-test"
-msgstr ""
+msgstr "Ange t-testets frihetsgrader"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "χ² test"
-msgstr ""
+msgstr "χ²-test"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Use for goodness of fit or independence tests"
-msgstr ""
+msgstr "Använd för anpassningstest eller oberoendetest"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Enter the calculated chi-squared statistic value"
-msgstr ""
+msgstr "Ange den beräknade chi-tvåstatistikan"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Enter the degrees of freedom for the chi-squared test"
-msgstr ""
+msgstr "Ange chi-tvåtestets frihetsgrader"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "F-test"
-msgstr ""
+msgstr "F-test"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Use for comparing variances or in ANOVA"
-msgstr ""
+msgstr "Använd för jämförelse av varianser eller vid ANOVA"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Enter the calculated F-statistic value"
-msgstr ""
+msgstr "Ange den beräknade F-statistikan"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Numerator df:"
-msgstr ""
+msgstr "Täljarens frihetsgrader:"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Enter the numerator degrees of freedom"
-msgstr ""
+msgstr "Ange täljarens frihetsgrader"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Denominator df:"
-msgstr ""
+msgstr "Nämnarens frihetsgrader:"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Enter the denominator degrees of freedom"
-msgstr ""
+msgstr "Ange nämnarens frihetsgrader"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Alternative Hypothesis"
@@ -1002,7 +1008,7 @@ msgstr ""
 msgctxt "SummaryStatsTestStatistics|"
 msgid ""
 "Choose the direction of the alternative hypothesis for directional tests"
-msgstr ""
+msgstr "Välj alternativhypotesens riktning för riktade test"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Two-sided"
@@ -1010,7 +1016,7 @@ msgstr ""
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Test if the parameter differs from the null value in either direction"
-msgstr ""
+msgstr "Testa om parametern avviker från nollhypotesens värde i någon riktning"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Greater"
@@ -1018,7 +1024,7 @@ msgstr ""
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Test if the parameter is greater than the null value"
-msgstr ""
+msgstr "Testa om parametern är större än nollhypotesens värde"
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Less"
@@ -1026,4 +1032,4 @@ msgstr ""
 
 msgctxt "SummaryStatsTestStatistics|"
 msgid "Test if the parameter is less than the null value"
-msgstr ""
+msgstr "Testa om parametern är mindre än nollhypotesens värde"
