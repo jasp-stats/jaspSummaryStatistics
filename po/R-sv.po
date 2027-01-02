@@ -2,290 +2,318 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspSummaryStatistics 0.96.4\n"
 "POT-Creation-Date: 2026-04-25 03:32\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2027-01-02 11:21+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspsummarystatistics-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "BF%s"
-msgstr ""
+msgstr "BF%s"
 
 msgid "Log(BF%s)"
-msgstr ""
+msgstr "Log(BF%s)"
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "Bayesian Independent Samples T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för oberoende stickprov"
 
 msgid "n%s"
-msgstr ""
+msgstr "n%s"
 
 msgid "n"
-msgstr ""
+msgstr "n"
 
 msgid "error %%"
-msgstr ""
+msgstr "fel %%"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "Proportional error estimate could not be computed."
-msgstr ""
+msgstr "Det relativa felet kunde inte skattas."
 
 msgid "Prior and Posterior"
-msgstr ""
+msgstr "Prior- och posteriorfördelning"
 
 msgid "Plotting not possible: %s"
-msgstr ""
+msgstr "Det gick inte att rita diagrammet: %s"
 
 msgid "Bayes Factor Robustness Check"
-msgstr ""
+msgstr "Robusthetskontroll av Bayesfaktorn"
 
 msgid "Plotting not possible: Bayes factor robustness check plot currently not supported for informed prior."
 msgstr ""
+"Diagram kan inte ritas: robusthetsdiagram för Bayesfaktorn stöds för "
+"närvarande inte för informerade priorer."
 
 msgid "Bayes factors could not be computed for 100 values of the prior."
-msgstr ""
+msgstr "Bayesfaktorer kunde inte beräknas för 100 priorvärden."
 
 msgid "max BF%s"
-msgstr ""
+msgstr "max BF%s"
 
 msgid "user prior"
-msgstr ""
+msgstr "användarens priorfördelning"
 
 msgid "wide prior"
-msgstr ""
+msgstr "bred priorfördelning"
 
 msgid "ultrawide prior"
-msgstr ""
+msgstr "mycket bred priorfördelning"
 
 msgid "%1$s at r==%2$s"
-msgstr ""
+msgstr "%1$s vid r==%2$s"
 
 msgid "Cauchy prior width"
-msgstr ""
+msgstr "Bredd för Cauchy-priorfördelningen"
 
 msgid "For all tests, the alternative hypothesis specifies that group 1 is greater than group 2."
 msgstr ""
+"För alla test anger alternativhypotesen att grupp 1 är större än grupp 2."
 
 msgid "For all tests, the alternative hypothesis specifies that the mean is greater than 0."
-msgstr ""
+msgstr "För alla test anger alternativhypotesen att medelvärdet är större än 0."
 
 msgid "For all tests, the alternative hypothesis specifies that measure 1 is greater than measure 2."
 msgstr ""
+"För alla test anger alternativhypotesen att mätning 1 är större än mätning 2."
 
 msgid "For all tests, the alternative hypothesis specifies that group 1 is less than group 2."
 msgstr ""
+"För alla test anger alternativhypotesen att grupp 1 är mindre än grupp 2."
 
 msgid "For all tests, the alternative hypothesis specifies that the mean is less than 0."
-msgstr ""
+msgstr "För alla test anger alternativhypotesen att medelvärdet är mindre än 0."
 
 msgid "For all tests, the alternative hypothesis specifies that measure 1 is less than measure 2."
 msgstr ""
+"För alla test anger alternativhypotesen att mätning 1 är mindre än mätning 2."
 
 msgid "Bayesian One Sample T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för ett stickprov"
 
 msgid "Bayesian Paired Samples T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för parade stickprov"
 
 msgid "Not enough observations."
-msgstr ""
+msgstr "För få observationer."
 
 msgid "Model Summary"
-msgstr ""
+msgstr "Modellsammanfattning"
 
 msgid "Effect size"
-msgstr ""
+msgstr "Effektstorlek"
 
 msgid "Standard error"
-msgstr ""
+msgstr "Standardfel"
 
 msgid "Max %1$s"
-msgstr ""
+msgstr "Max %1$s"
 
 msgid "Default %1$s"
-msgstr ""
+msgstr "Förvald %1$s"
 
 msgid "exp(Effect size)"
-msgstr ""
+msgstr "exp(Effektstorlek)"
 
 msgid "Bayes Factor Robustness Plot"
-msgstr ""
+msgstr "Robusthetsdiagram för Bayesfaktorn"
 
 msgid "Bayes factor contours breaks could not be parsed into numbers."
-msgstr ""
+msgstr "Gränsvärdena för Bayesfaktorns konturer kunde inte tolkas som tal."
 
 msgid "Bayes factor contours breaks must be positive."
-msgstr ""
+msgstr "Gränsvärdena för Bayesfaktorns konturer måste vara positiva."
 
 msgid "Bayes factor contours breaks must be increasing."
-msgstr ""
+msgstr "Gränsvärdena för Bayesfaktorns konturer måste vara stigande."
 
 msgid "exp(Prior mean)"
-msgstr ""
+msgstr "exp(Priormedelvärde)"
 
 msgid "Prior mean"
-msgstr ""
+msgstr "Priormedelvärde"
 
 msgid "Prior standard deviation"
-msgstr ""
+msgstr "Priorstandardavvikelse"
 
 msgid "The default Bayes factor is based on unit information prior corresponding to a %1$s effect size, a normal distribution with mean = 0 and sd = %2$s."
 msgstr ""
+"Den förvalda Bayesfaktorn bygger på en enhetsinformationsprior för den valda "
+"effektstorleken (%1$s): en normalfördelning med medelvärde = 0 och "
+"standardavvikelse = %2$s."
 
 msgid "Bayesian Binomial Test"
-msgstr ""
+msgstr "Bayesianskt binomialtest"
 
 msgid "- *Bayes factor*: If one-sided test is requested:\n  - BF+0: Bayes factor that quantifies evidence for the one-sided alternative hypothesis that the population mean is larger than the test value\n  - BF-0: Bayes factor that quantifies evidence for the one-sided alternative hypothesis that the population mean is smaller than the test value\n- BF0+: Bayes factor that quantifies evidence for the null hypothesis relative to the one-sided alternative hypothesis that the population mean is larger than the test value\n- BF0-: Bayes factor that quantifies evidence for the null hypothesis relative to the one-sided alternative hypothesis that that the population mean is smaller than the test value\n  - **p**: p-value corresponding to t-statistic."
 msgstr ""
+"- *Bayesfaktor*: Vid ensidiga test:\n"
+"  - BF+0: Bayesfaktor som kvantifierar evidens för den ensidiga "
+"alternativhypotesen att populationsmedelvärdet är större än testvärdet\n"
+"  - BF-0: Bayesfaktor som kvantifierar evidens för den ensidiga "
+"alternativhypotesen att populationsmedelvärdet är mindre än testvärdet\n"
+"  - BF0+: Bayesfaktor som kvantifierar evidens för nollhypotesen i "
+"förhållande till den ensidiga alternativhypotesen att populationsmedelvärdet "
+"är större än testvärdet\n"
+"  - BF0-: Bayesfaktor som kvantifierar evidens för nollhypotesen i "
+"förhållande till den ensidiga alternativhypotesen att populationsmedelvärdet "
+"är mindre än testvärdet\n"
+"- **p**: p-värde som motsvarar t-statistikan."
 
 msgid "Successes"
-msgstr ""
+msgstr "Lyckade utfall"
 
 msgid "Failures"
-msgstr ""
+msgstr "Misslyckade utfall"
 
 msgid "Proportion"
-msgstr ""
+msgstr "Andel"
 
 msgid "Test value"
-msgstr ""
+msgstr "Testvärde"
 
 msgid "Plotting not possible: Posterior too peaked!"
-msgstr ""
+msgstr "Diagram kan inte ritas: posteriorfördelningen är för spetsig!"
 
 msgid "Population proportion"
-msgstr ""
+msgstr "Populationsandel"
 
 msgid "Plotting not possible: Cannot evaluate prior or posterior density!"
 msgstr ""
+"Diagram kan inte ritas: prior- eller posteriortätheten kan inte beräknas!"
 
 msgid "Proportions tested against value: %s."
-msgstr ""
+msgstr "Andelar som testas mot värdet: %s."
 
 msgid "For all tests, the alternative hypothesis specifies that the proportion is greater than %s."
-msgstr ""
+msgstr "För alla test anger alternativhypotesen att andelen är större än %s."
 
 msgid "For all tests, the alternative hypothesis specifies that the proportion is less than %s."
-msgstr ""
+msgstr "För alla test anger alternativhypotesen att andelen är mindre än %s."
 
 msgid "Cannot test the hypothesis that the test value is greater than 1."
-msgstr ""
+msgstr "Det går inte att testa hypotesen att testvärdet är större än 1."
 
 msgid "Cannot test the hypothesis that the test value is less than 0."
-msgstr ""
+msgstr "Det går inte att testa hypotesen att testvärdet är mindre än 0."
 
 msgid "Undefined hypothesis"
-msgstr ""
+msgstr "Odefinierad hypotes"
 
 msgid "r"
-msgstr ""
+msgstr "r"
 
 msgid "tau"
-msgstr ""
+msgstr "tau"
 
 msgid "rho"
-msgstr ""
+msgstr "rho"
 
 msgid "%s%% Credible interval"
-msgstr ""
+msgstr "%s %% kredibilitetsintervall"
 
 msgid "Inferential Plots"
-msgstr ""
+msgstr "Inferensdiagram"
 
 msgid "Normal(%1$s, %2$s)"
-msgstr ""
+msgstr "Normal(%1$s, %2$s)"
 
 msgid "Student-t(%1$s, %2$s, %3$s)"
-msgstr ""
+msgstr "Student-t(%1$s, %2$s, %3$s)"
 
 msgid "Cauchy(%1$s, %2$s)"
-msgstr ""
+msgstr "Cauchy(%1$s, %2$s)"
 
 msgid "Beta(%1$s, %2$s)"
-msgstr ""
+msgstr "Beta(%1$s, %2$s)"
 
 msgid "Uniform(%1$s, %2$s)"
-msgstr ""
+msgstr "Likformig(%1$s, %2$s)"
 
 msgid "Spike(%1$s)"
-msgstr ""
+msgstr "Punktmassa(%1$s)"
 
 msgid "Prior"
-msgstr ""
+msgstr "Prior"
 
 msgid "Compared to %1$s."
-msgstr ""
+msgstr "Jämfört med %1$s."
 
 msgid "The variance parameter of the normal distribution is assumed to be known."
-msgstr ""
+msgstr "Normalfördelningens variansparameter antas vara känd."
 
 msgid "Probability"
-msgstr ""
+msgstr "Sannolikhet"
 
 msgid "Density"
-msgstr ""
+msgstr "Täthet"
 
 msgid "Model Comparison"
-msgstr ""
+msgstr "Modelljämförelse"
 
 msgid "Number of covariates"
-msgstr ""
+msgstr "Antal kovariater"
 
 msgid "R%s"
-msgstr ""
+msgstr "R%s"
 
 msgid "Robustness Plot"
-msgstr ""
+msgstr "Robusthetsdiagram"
 
 msgid "r scale"
-msgstr ""
+msgstr "r-skala"
 
 msgid "r scale used is: %s."
-msgstr ""
+msgstr "Den använda r-skalan är: %s."
 
 msgid "n = %i"
-msgstr ""
+msgstr "n = %i"
 
 msgid "Bayesian Linear Regression"
-msgstr ""
+msgstr "Bayesiansk linjär regression"
 
 msgid "Number of Covariates must be less than N-1 (sample size minus 1)"
 msgstr ""
+"Antalet kovariater måste vara mindre än N−1 (stickprovsstorleken minus 1)"
 
 msgid "Input: When number of covariates for Alternative hypothesis is greater than that of Null hypothesis, the R%s has to be higher under Alternative than under Null hypothesis"
 msgstr ""
+"Indata: när alternativhypotesen har fler kovariater än nollhypotesen måste "
+"R%s vara högre för alternativhypotesen än för nollhypotesen"
 
 msgid "Test Statistics"
-msgstr ""
+msgstr "Teststatistika"
 
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgid "Statistic"
-msgstr ""
+msgstr "Teststatistika"
 
 msgid "df"
-msgstr ""
+msgstr "fg"
 
 msgid "df1"
-msgstr ""
+msgstr "fg1"
 
 msgid "df2"
-msgstr ""
+msgstr "fg2"
 
 msgid "z"
-msgstr ""
+msgstr "z"
 
 msgid "χ²"
-msgstr ""
+msgstr "χ²"
 
 msgid "F"
-msgstr ""
+msgstr "F"
