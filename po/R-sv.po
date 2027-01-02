@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspSummaryStatistics 0.96.4\n"
 "POT-Creation-Date: 2026-04-25 03:32\n"
-"PO-Revision-Date: 2027-01-02 10:11+0000\n"
+"PO-Revision-Date: 2027-01-02 10:14+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -177,7 +177,7 @@ msgid "Failures"
 msgstr "Misslyckade utfall"
 
 msgid "Proportion"
-msgstr ""
+msgstr "Andel"
 
 msgid "Test value"
 msgstr "Testvärde"
@@ -193,19 +193,19 @@ msgstr ""
 "Diagram kan inte ritas: prior- eller posteriortätheten kan inte beräknas!"
 
 msgid "Proportions tested against value: %s."
-msgstr ""
+msgstr "Andelar som testas mot värdet: %s."
 
 msgid "For all tests, the alternative hypothesis specifies that the proportion is greater than %s."
-msgstr ""
+msgstr "För alla test anger alternativhypotesen att andelen är större än %s."
 
 msgid "For all tests, the alternative hypothesis specifies that the proportion is less than %s."
-msgstr ""
+msgstr "För alla test anger alternativhypotesen att andelen är mindre än %s."
 
 msgid "Cannot test the hypothesis that the test value is greater than 1."
-msgstr ""
+msgstr "Det går inte att testa hypotesen att testvärdet är större än 1."
 
 msgid "Cannot test the hypothesis that the test value is less than 0."
-msgstr ""
+msgstr "Det går inte att testa hypotesen att testvärdet är mindre än 0."
 
 msgid "Undefined hypothesis"
 msgstr "Odefinierad hypotes"
@@ -223,7 +223,7 @@ msgid "%s%% Credible interval"
 msgstr "%s %% kredibilitetsintervall"
 
 msgid "Inferential Plots"
-msgstr ""
+msgstr "Inferensdiagram"
 
 msgid "Normal(%1$s, %2$s)"
 msgstr "Normal(%1$s, %2$s)"
