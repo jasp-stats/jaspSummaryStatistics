@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspSummaryStatistics 0.96.4\n"
 "POT-Creation-Date: 2026-04-25 03:32\n"
-"PO-Revision-Date: 2027-01-02 09:20+0000\n"
+"PO-Revision-Date: 2027-01-02 09:24+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -24,7 +24,7 @@ msgid "t"
 msgstr "t"
 
 msgid "Bayesian Independent Samples T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för oberoende stickprov"
 
 msgid "n%s"
 msgstr "n%s"
@@ -99,10 +99,10 @@ msgstr ""
 "För alla test anger alternativhypotesen att mätning 1 är mindre än mätning 2."
 
 msgid "Bayesian One Sample T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för ett stickprov"
 
 msgid "Bayesian Paired Samples T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för parade stickprov"
 
 msgid "Not enough observations."
 msgstr "För få observationer."
@@ -153,7 +153,7 @@ msgstr ""
 "standardavvikelse = %2$s."
 
 msgid "Bayesian Binomial Test"
-msgstr ""
+msgstr "Bayesianskt binomialtest"
 
 msgid "- *Bayes factor*: If one-sided test is requested:\n  - BF+0: Bayes factor that quantifies evidence for the one-sided alternative hypothesis that the population mean is larger than the test value\n  - BF-0: Bayes factor that quantifies evidence for the one-sided alternative hypothesis that the population mean is smaller than the test value\n- BF0+: Bayes factor that quantifies evidence for the null hypothesis relative to the one-sided alternative hypothesis that the population mean is larger than the test value\n- BF0-: Bayes factor that quantifies evidence for the null hypothesis relative to the one-sided alternative hypothesis that that the population mean is smaller than the test value\n  - **p**: p-value corresponding to t-statistic."
 msgstr ""
@@ -171,16 +171,16 @@ msgstr ""
 "- **p**: p-värde som motsvarar t-statistikan."
 
 msgid "Successes"
-msgstr ""
+msgstr "Lyckade utfall"
 
 msgid "Failures"
-msgstr ""
+msgstr "Misslyckade utfall"
 
 msgid "Proportion"
 msgstr ""
 
 msgid "Test value"
-msgstr ""
+msgstr "Testvärde"
 
 msgid "Plotting not possible: Posterior too peaked!"
 msgstr "Diagram kan inte ritas: posteriorfördelningen är för spetsig!"
@@ -262,13 +262,13 @@ msgid "Model Comparison"
 msgstr "Modelljämförelse"
 
 msgid "Number of covariates"
-msgstr ""
+msgstr "Antal kovariater"
 
 msgid "R%s"
 msgstr "R%s"
 
 msgid "Robustness Plot"
-msgstr ""
+msgstr "Robusthetsdiagram"
 
 msgid "r scale"
 msgstr "r-skala"
@@ -280,7 +280,7 @@ msgid "n = %i"
 msgstr "n = %i"
 
 msgid "Bayesian Linear Regression"
-msgstr ""
+msgstr "Bayesiansk linjär regression"
 
 msgid "Number of Covariates must be less than N-1 (sample size minus 1)"
 msgstr ""
@@ -292,7 +292,7 @@ msgstr ""
 "R%s vara högre för alternativhypotesen än för nollhypotesen"
 
 msgid "Test Statistics"
-msgstr ""
+msgstr "Teststatistika"
 
 msgid "Test"
 msgstr "Test"
