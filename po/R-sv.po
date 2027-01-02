@@ -2,14 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspSummaryStatistics 0.96.4\n"
 "POT-Creation-Date: 2026-04-25 03:32\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2027-01-02 06:19+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
+"jaspsummarystatistics-r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "BF%s"
 msgstr ""
@@ -18,7 +21,7 @@ msgid "Log(BF%s)"
 msgstr ""
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "Bayesian Independent Samples T-Test"
 msgstr ""
@@ -33,7 +36,7 @@ msgid "error %%"
 msgstr ""
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "Proportional error estimate could not be computed."
 msgstr ""
@@ -99,7 +102,7 @@ msgid "Not enough observations."
 msgstr ""
 
 msgid "Model Summary"
-msgstr ""
+msgstr "Modellsammanfattning"
 
 msgid "Effect size"
 msgstr ""
@@ -228,7 +231,7 @@ msgid "The variance parameter of the normal distribution is assumed to be known.
 msgstr ""
 
 msgid "Probability"
-msgstr ""
+msgstr "Sannolikhet"
 
 msgid "Density"
 msgstr ""
@@ -240,7 +243,7 @@ msgid "Number of covariates"
 msgstr ""
 
 msgid "R%s"
-msgstr ""
+msgstr "R%s"
 
 msgid "Robustness Plot"
 msgstr ""
@@ -267,10 +270,10 @@ msgid "Test Statistics"
 msgstr ""
 
 msgid "Test"
-msgstr ""
+msgstr "Test"
 
 msgid "Statistic"
-msgstr ""
+msgstr "Teststatistika"
 
 msgid "df"
 msgstr ""
