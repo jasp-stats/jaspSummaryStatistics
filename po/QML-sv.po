@@ -10,7 +10,7 @@ msgstr ""
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
 "jaspsummarystatistics-qml/sv/>\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2027-01-02 09:05+0000\n"
+"PO-Revision-Date: 2027-01-02 09:15+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
@@ -19,11 +19,11 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "T-Tests"
-msgstr ""
+msgstr "t-test"
 
 msgctxt "Description|"
 msgid "Bayesian Independent Samples T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för oberoende stickprov"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Independent Samples T-Test"
@@ -31,7 +31,7 @@ msgstr "S.S. Bayesianskt t-test för oberoende stickprov"
 
 msgctxt "Description|"
 msgid "Bayesian Paired Samples T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för parade stickprov"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Paired Samples T-Test"
@@ -39,7 +39,7 @@ msgstr "S.S. Bayesianskt t-test för parade stickprov"
 
 msgctxt "Description|"
 msgid "Bayesian One Sample T-Test"
-msgstr ""
+msgstr "Bayesianskt t-test för ett stickprov"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian One Sample T-Test"
@@ -51,7 +51,7 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "Bayesian Correlation"
-msgstr ""
+msgstr "Bayesiansk korrelation"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Correlation"
@@ -59,7 +59,7 @@ msgstr "S.S. Bayesiansk korrelation"
 
 msgctxt "Description|"
 msgid "Bayesian Linear Regression"
-msgstr ""
+msgstr "Bayesiansk linjär regression"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Linear Regression"
@@ -67,11 +67,11 @@ msgstr "S.S. Bayesiansk linjär regression"
 
 msgctxt "Description|"
 msgid "Frequencies"
-msgstr ""
+msgstr "Frekvenser"
 
 msgctxt "Description|"
 msgid "Bayesian Binomial Test"
-msgstr ""
+msgstr "Bayesianskt binomialtest"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian Binomial Test"
@@ -79,7 +79,7 @@ msgstr "S.S. Bayesianskt binomialtest"
 
 msgctxt "Description|"
 msgid "Bayesian A/B Test"
-msgstr ""
+msgstr "Bayesianskt A/B-test"
 
 msgctxt "Description|"
 msgid "S.S. Bayesian A/B Test"
@@ -103,15 +103,15 @@ msgstr ""
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Normal Prior on Log Odds Ratio"
-msgstr ""
+msgstr "Normalprior för logaritmerad oddskvot"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "μ:"
-msgstr ""
+msgstr "μ:"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "σ:"
-msgstr ""
+msgstr "σ:"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Descriptives"
@@ -147,7 +147,7 @@ msgstr ""
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Compare to null model"
-msgstr ""
+msgstr "Jämför med nollmodellen"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Advanced Options"
@@ -159,19 +159,19 @@ msgstr ""
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Log odds ratio = 0"
-msgstr ""
+msgstr "Logaritmerad oddskvot = 0"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Log odds ratio > 0"
-msgstr ""
+msgstr "Logaritmerad oddskvot > 0"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Log odds ratio < 0"
-msgstr ""
+msgstr "Logaritmerad oddskvot < 0"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Log odds ratio ≠ 0"
-msgstr ""
+msgstr "Logaritmerad oddskvot ≠ 0"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Sampling"
@@ -183,23 +183,23 @@ msgstr ""
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Robustness Plot"
-msgstr ""
+msgstr "Robusthetsdiagram"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "No. Steps"
-msgstr ""
+msgstr "Antal steg"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "Step Range"
-msgstr ""
+msgstr "Stegintervall"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "lower:"
-msgstr ""
+msgstr "nedre:"
 
 msgctxt "SummaryStatsABTestBayesian|"
 msgid "upper:"
-msgstr ""
+msgstr "övre:"
 
 msgctxt "SummaryStatsBinomialTestBayesian|"
 msgid "Successes"
@@ -211,7 +211,7 @@ msgstr ""
 
 msgctxt "SummaryStatsBinomialTestBayesian|"
 msgid "Test value"
-msgstr ""
+msgstr "Testvärde"
 
 msgctxt "SummaryStatsBinomialTestBayesian|"
 msgid "Alt. Hypothesis"
@@ -267,7 +267,7 @@ msgstr ""
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Kendall's tau-b"
-msgstr ""
+msgstr "Kendalls tau-b"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Spearman's rho"
@@ -283,11 +283,11 @@ msgstr ""
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Correlated positively"
-msgstr ""
+msgstr "Positivt korrelerade"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Correlated negatively"
-msgstr ""
+msgstr "Negativt korrelerade"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Credible intervals"
@@ -307,11 +307,11 @@ msgstr ""
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Estimation info"
-msgstr ""
+msgstr "Skattningsinformation"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Testing info"
-msgstr ""
+msgstr "Testinformation"
 
 msgctxt "SummaryStatsCorrelationBayesianPairs|"
 msgid "Bayes factor robustness check"
@@ -339,7 +339,7 @@ msgstr "Nollmodell"
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "Number of covariates"
-msgstr ""
+msgstr "Antal kovariater"
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "R-squared"
@@ -371,7 +371,7 @@ msgstr ""
 
 msgctxt "SummaryStatsRegressionLinearBayesian|"
 msgid "r scale covariates"
-msgstr ""
+msgstr "r-skala för kovariater"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "t"
@@ -383,15 +383,15 @@ msgstr ""
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Group 1 ≠ Group 2"
-msgstr ""
+msgstr "Grupp 1 ≠ Grupp 2"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Group 1 > Group 2"
-msgstr ""
+msgstr "Grupp 1 > Grupp 2"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Group 1 < Group 2"
-msgstr ""
+msgstr "Grupp 1 < Grupp 2"
 
 msgctxt "SummaryStatsTTestBayesianIndependentSamples|"
 msgid "Plots"
@@ -487,7 +487,7 @@ msgstr "Använd vanliga bayesianska test utifrån sammanfattande statistik"
 
 msgctxt "Description|"
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Övrigt"
 
 msgctxt "Description|"
 msgid "General Bayesian Tests"
@@ -591,7 +591,7 @@ msgstr ""
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Alternative Hypothesis"
-msgstr ""
+msgstr "Alternativhypotes"
 
 msgctxt "SummaryStatsGeneralBayesianTests|"
 msgid "Plots"
@@ -903,7 +903,7 @@ msgstr ""
 
 msgctxt "Description|"
 msgid "Test Statistics"
-msgstr ""
+msgstr "Teststatistika"
 
 msgctxt "Description|"
 msgid "S.S. Test Statistics"
