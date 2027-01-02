@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspSummaryStatistics 0.96.4\n"
 "POT-Creation-Date: 2026-04-25 03:32\n"
-"PO-Revision-Date: 2027-01-02 08:51+0000\n"
+"PO-Revision-Date: 2027-01-02 09:10+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/"
@@ -18,7 +18,7 @@ msgid "BF%s"
 msgstr ""
 
 msgid "Log(BF%s)"
-msgstr ""
+msgstr "Log(BF%s)"
 
 msgid "t"
 msgstr "t"
@@ -27,7 +27,7 @@ msgid "Bayesian Independent Samples T-Test"
 msgstr ""
 
 msgid "n%s"
-msgstr ""
+msgstr "n%s"
 
 msgid "n"
 msgstr ""
@@ -39,7 +39,7 @@ msgid "p"
 msgstr "p"
 
 msgid "Proportional error estimate could not be computed."
-msgstr ""
+msgstr "Det relativa felet kunde inte skattas."
 
 msgid "Prior and Posterior"
 msgstr ""
@@ -52,9 +52,11 @@ msgstr ""
 
 msgid "Plotting not possible: Bayes factor robustness check plot currently not supported for informed prior."
 msgstr ""
+"Diagram kan inte ritas: robusthetsdiagram för Bayesfaktorn stöds för "
+"närvarande inte för informerade priorer."
 
 msgid "Bayes factors could not be computed for 100 values of the prior."
-msgstr ""
+msgstr "Bayesfaktorer kunde inte beräknas för 100 priorvärden."
 
 msgid "max BF%s"
 msgstr ""
@@ -76,21 +78,25 @@ msgstr ""
 
 msgid "For all tests, the alternative hypothesis specifies that group 1 is greater than group 2."
 msgstr ""
+"För alla test anger alternativhypotesen att grupp 1 är större än grupp 2."
 
 msgid "For all tests, the alternative hypothesis specifies that the mean is greater than 0."
-msgstr ""
+msgstr "För alla test anger alternativhypotesen att medelvärdet är större än 0."
 
 msgid "For all tests, the alternative hypothesis specifies that measure 1 is greater than measure 2."
 msgstr ""
+"För alla test anger alternativhypotesen att mätning 1 är större än mätning 2."
 
 msgid "For all tests, the alternative hypothesis specifies that group 1 is less than group 2."
 msgstr ""
+"För alla test anger alternativhypotesen att grupp 1 är mindre än grupp 2."
 
 msgid "For all tests, the alternative hypothesis specifies that the mean is less than 0."
-msgstr ""
+msgstr "För alla test anger alternativhypotesen att medelvärdet är mindre än 0."
 
 msgid "For all tests, the alternative hypothesis specifies that measure 1 is less than measure 2."
 msgstr ""
+"För alla test anger alternativhypotesen att mätning 1 är mindre än mätning 2."
 
 msgid "Bayesian One Sample T-Test"
 msgstr ""
@@ -99,7 +105,7 @@ msgid "Bayesian Paired Samples T-Test"
 msgstr ""
 
 msgid "Not enough observations."
-msgstr ""
+msgstr "För få observationer."
 
 msgid "Model Summary"
 msgstr "Modellsammanfattning"
@@ -111,37 +117,40 @@ msgid "Standard error"
 msgstr ""
 
 msgid "Max %1$s"
-msgstr ""
+msgstr "Max %1$s"
 
 msgid "Default %1$s"
-msgstr ""
+msgstr "Förvald %1$s"
 
 msgid "exp(Effect size)"
-msgstr ""
+msgstr "exp(Effektstorlek)"
 
 msgid "Bayes Factor Robustness Plot"
 msgstr ""
 
 msgid "Bayes factor contours breaks could not be parsed into numbers."
-msgstr ""
+msgstr "Gränsvärdena för Bayesfaktorns konturer kunde inte tolkas som tal."
 
 msgid "Bayes factor contours breaks must be positive."
-msgstr ""
+msgstr "Gränsvärdena för Bayesfaktorns konturer måste vara positiva."
 
 msgid "Bayes factor contours breaks must be increasing."
-msgstr ""
+msgstr "Gränsvärdena för Bayesfaktorns konturer måste vara stigande."
 
 msgid "exp(Prior mean)"
-msgstr ""
+msgstr "exp(Priormedelvärde)"
 
 msgid "Prior mean"
-msgstr ""
+msgstr "Priormedelvärde"
 
 msgid "Prior standard deviation"
-msgstr ""
+msgstr "Priorstandardavvikelse"
 
 msgid "The default Bayes factor is based on unit information prior corresponding to a %1$s effect size, a normal distribution with mean = 0 and sd = %2$s."
 msgstr ""
+"Den förvalda Bayesfaktorn bygger på en enhetsinformationsprior för den valda "
+"effektstorleken (%1$s): en normalfördelning med medelvärde = 0 och "
+"standardavvikelse = %2$s."
 
 msgid "Bayesian Binomial Test"
 msgstr ""
@@ -174,13 +183,14 @@ msgid "Test value"
 msgstr ""
 
 msgid "Plotting not possible: Posterior too peaked!"
-msgstr ""
+msgstr "Diagram kan inte ritas: posteriorfördelningen är för spetsig!"
 
 msgid "Population proportion"
 msgstr ""
 
 msgid "Plotting not possible: Cannot evaluate prior or posterior density!"
 msgstr ""
+"Diagram kan inte ritas: prior- eller posteriortätheten kan inte beräknas!"
 
 msgid "Proportions tested against value: %s."
 msgstr ""
@@ -210,7 +220,7 @@ msgid "rho"
 msgstr ""
 
 msgid "%s%% Credible interval"
-msgstr ""
+msgstr "%s %% kredibilitetsintervall"
 
 msgid "Inferential Plots"
 msgstr ""
@@ -219,28 +229,28 @@ msgid "Normal(%1$s, %2$s)"
 msgstr ""
 
 msgid "Student-t(%1$s, %2$s, %3$s)"
-msgstr ""
+msgstr "Student-t(%1$s, %2$s, %3$s)"
 
 msgid "Cauchy(%1$s, %2$s)"
 msgstr ""
 
 msgid "Beta(%1$s, %2$s)"
-msgstr ""
+msgstr "Beta(%1$s, %2$s)"
 
 msgid "Uniform(%1$s, %2$s)"
-msgstr ""
+msgstr "Likformig(%1$s, %2$s)"
 
 msgid "Spike(%1$s)"
-msgstr ""
+msgstr "Punktmassa(%1$s)"
 
 msgid "Prior"
 msgstr ""
 
 msgid "Compared to %1$s."
-msgstr ""
+msgstr "Jämfört med %1$s."
 
 msgid "The variance parameter of the normal distribution is assumed to be known."
-msgstr ""
+msgstr "Normalfördelningens variansparameter antas vara känd."
 
 msgid "Probability"
 msgstr "Sannolikhet"
@@ -264,19 +274,22 @@ msgid "r scale"
 msgstr ""
 
 msgid "r scale used is: %s."
-msgstr ""
+msgstr "Den använda r-skalan är: %s."
 
 msgid "n = %i"
-msgstr ""
+msgstr "n = %i"
 
 msgid "Bayesian Linear Regression"
 msgstr ""
 
 msgid "Number of Covariates must be less than N-1 (sample size minus 1)"
 msgstr ""
+"Antalet kovariater måste vara mindre än N−1 (stickprovsstorleken minus 1)"
 
 msgid "Input: When number of covariates for Alternative hypothesis is greater than that of Null hypothesis, the R%s has to be higher under Alternative than under Null hypothesis"
 msgstr ""
+"Indata: när alternativhypotesen har fler kovariater än nollhypotesen måste "
+"R%s vara högre för alternativhypotesen än för nollhypotesen"
 
 msgid "Test Statistics"
 msgstr ""
